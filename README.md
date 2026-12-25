@@ -107,6 +107,33 @@ Streamlit will open at `http://localhost:8501`.
 4. Head to **Data Quality & Cleaning** to inspect issues and run only the fixes you want.
 5. Check the dashboard, analysis pages, and insights, then grab your PDF/Excel/CSV from **Download Reports**.
 
+## Dataset description
+
+The app works with any uploaded CSV, `.xlsx`, or `.xls` sales file. To make testing easy, it ships with `sample_data/sample_sales.csv`, a synthetic 2-year retail dataset (no real company or customer data):
+
+- **Size:** 1,170 raw rows x 12 columns (2024-01-01 to 2025-12-31)
+- **Columns:** `Order ID`, `Order Date`, `Product Name`, `Category`, `Quantity`, `Unit Price`, `Sales`, `Profit`, `Region`, `State`, `City`, `Customer ID`
+- **Intentional test defects:** 8 exact duplicate rows, 15 missing cells (`City`, `Customer ID`), 3 unparseable dates, 4 whitespace/casing variants in `Region` (`' east '`, `' midwest '`), and 2 negative-quantity return rows so the cleaning workflow can be demonstrated directly.
+
+## Data cleaning methodology
+
+Nothing in the raw upload is modified or deleted automatically. On **Data Quality & Cleaning**, the app audits the dataset first and computes a weighted 0-100 Data Quality Score across mapped analytical columns:
+
+- **Completeness (35%):** share of non-null cells
+- **Validity (30%):** share of numeric/date values that parse cleanly with non-negative quantities and unit prices
+- **Uniqueness (20%):** share of non-duplicate rows
+- **Consistency (15%):** share of text values free of surrounding spaces or capitalization variants
+
+Users then select only the rules they want (remove empty rows, drop duplicates, trim spaces, standardize casing, parse currency/dates including DD/MM/YYYY, handle missing values, keep or drop negative-quantity returns). Every operation is logged with before/after counts, and the original uploaded DataFrame stays untouched in session state.
+
+## Analysis methodology
+
+1. **Schema-agnostic mapping:** `column_mapper.py` normalizes headers and matches common synonyms plus datatype checks (dates, numbers, text) to 13 canonical sales fields, with manual overrides in the UI.
+2. **KPI computation:** `kpi_calculator.py` calculates totals and ratios directly from active rows with division-by-zero protection and explicit formulas. Missing columns (such as `Profit`) disable only the affected metrics instead of inventing values.
+3. **Dimensional breakdowns:** Products (rankings, revenue share %, Pareto 80/20 count, loss-maker filter only when profit exists), Categories (share %, volume, margins), and Regions (territory comparison plus US state or world country choropleth when names match).
+4. **Time-series & guardrails:** Resampling across Daily, Weekly, Monthly, Quarterly, and Yearly frequencies with period-over-period growth %. Seasonality charts require at least 12 distinct months; yearly views require at least 2 distinct years or 365+ days.
+5. **Grounded insights:** `insights_engine.py` turns those computed tables into separate **Observation** (factual metric) and **Recommendation** (suggested action) cards without needing an external AI API.
+
 ## KPI formulas
 
 | KPI | Formula | Fallback / note |
@@ -122,10 +149,29 @@ Streamlit will open at `http://localhost:8501`.
 ## Running the tests
 
 ```bash
-python -m pytest -v
+python -m pytest tests -q
 ```
 
 The 10 tests in `tests/test_analysis.py` cover a standard dataset, missing values and duplicates, completely renamed columns, datasets without profit, invalid and DD/MM/YYYY dates, currency strings and derived sales, division-by-zero and empty filters, bad/empty/unsupported files, multi-sheet Excel + negative quantities, period comparisons, and PDF/Excel/CSV exports.
+
+## Sample dataset findings and recommendations
+
+*(Computed from `sample_data/sample_sales.csv` after removing 8 duplicate rows and 3 invalid dates and normalizing region casing: 1,159 rows, quality score 99.8 -> 100.0. Because this is synthetic demo data, these figures illustrate how the app analyzes a real file.)*
+
+**Key findings**
+- **Overall KPIs:** Total Revenue **$430,483.05**, Total Profit **$92,781.66** (21.6% margin), **834** unique orders, **2,770** units sold, AOV **$516.17**, ASP **$155.41**.
+- **Top category:** `Electronics` leads with **$199.1K** (46.2% of revenue across 263 orders). `Accessories` has the lowest revenue (**$25.9K**, 6.0% share) but the highest profit margin (**33.3%** vs **16.7%** in `Furniture`).
+- **Product concentration:** `ProBook 14 Laptop` is the top SKU (**$87.6K**, 20.4% share). **8 of 20 products** (40% of the catalog) generate roughly 80% of total revenue.
+- **Negative-profit item:** `Conference Side Table` is the only SKU with negative total profit (**-$2.4K**).
+- **Regional spread:** `West` leads (**$177.1K**, 41.2% share) vs `Midwest` (**$41.4K**, 9.6% share) — a **4.3x** gap.
+- **Trend & peak period:** Monthly revenue peaked in **2024-10 ($40.5K)** and dipped lowest in **2024-02 ($6.5K)**. Comparing the two halves of the date span, 3 products fell over 20% (led by `ProBook 14 Laptop`, down 47.0% from $57.3K to $30.4K).
+
+**Actionable recommendations**
+- Keep strong stock coverage and fast replenishment on `Electronics` leaders and the 8 core Pareto SKUs.
+- Audit discounting, cost of goods, and shipping costs on `Conference Side Table` and lower-margin `Furniture` items before repricing or discontinuing.
+- Test cross-selling or bundles pairing high-margin `Accessories` (33.3% margin) with `Electronics` orders.
+- Compare marketing coverage, delivery lead times, and assortment between `West` and `Midwest` to close the regional gap.
+- Investigate why 3 products dipped in the second half (stockouts, seasonal shifts, or pricing) and prepare inventory ahead of peak Q4 months.
 
 ## Screenshots
 

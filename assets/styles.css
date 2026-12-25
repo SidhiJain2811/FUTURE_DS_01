@@ -27,7 +27,7 @@ html, body, [class*="css"] {
 }
 
 .block-container {
-  padding-top: 1.6rem;
+  padding-top: 1.5rem;
   padding-bottom: 2.5rem;
   max-width: 1280px;
 }
@@ -54,8 +54,8 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
 
 /* Page header */
 .ss-page-header {
-  margin-bottom: 1.25rem;
-  padding-bottom: 0.95rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.9rem;
   border-bottom: 1px solid var(--ss-border);
 }
 
@@ -65,7 +65,7 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ss-accent);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.24rem;
 }
 
 .ss-page-title {
@@ -81,7 +81,7 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
 .ss-page-subtitle {
   font-size: 0.93rem;
   color: var(--ss-muted);
-  margin: 0.35rem 0 0 0;
+  margin: 0.34rem 0 0 0;
   max-width: 72ch;
   line-height: 1.48;
 }
@@ -99,6 +99,17 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
   flex-direction: column;
   justify-content: space-between;
   margin-bottom: 0.75rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ss-kpi-card:hover {
+  border-color: var(--ss-border-strong);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+}
+
+.ss-kpi-primary {
+  border-top: 3px solid var(--ss-accent);
+  padding-top: calc(1rem - 2px);
 }
 
 .ss-kpi-label {
@@ -130,6 +141,17 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
   margin-top: 0.4rem;
   line-height: 1.35;
   overflow-wrap: break-word;
+}
+
+/* Subtle warning hint strip */
+.ss-nudge {
+  background-color: var(--ss-warn-bg);
+  border: 1px solid var(--ss-warn-border);
+  color: var(--ss-warn-ink);
+  border-radius: 8px;
+  padding: 0.52rem 0.85rem;
+  font-size: 0.82rem;
+  margin: 0.15rem 0 0.85rem 0;
 }
 
 /* Content surface panels */
@@ -195,6 +217,11 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
   border-radius: 8px;
   padding: 0.95rem 1.1rem;
   margin-bottom: 0.75rem;
+  transition: border-color 0.14s ease;
+}
+
+.ss-insight-card:hover {
+  border-color: var(--ss-border-strong);
 }
 
 .ss-insight-positive {
@@ -333,6 +360,16 @@ section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="
   color: var(--ss-muted);
   margin-top: 3px;
   line-height: 1.38;
+}
+
+/* Framed Plotly chart cards matching KPI cards */
+[data-testid="stPlotlyChart"] {
+  background-color: var(--ss-surface);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius);
+  padding: 0.35rem 0.55rem 0.2rem 0.55rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  margin-bottom: 0.45rem;
 }
 
 /* Buttons */

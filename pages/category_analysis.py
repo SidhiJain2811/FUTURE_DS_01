@@ -82,6 +82,15 @@ with c2:
     fig.update_layout(
         showlegend=True,
         legend=dict(orientation="h", yanchor="top", y=-0.04, xanchor="center", x=0.5, font=dict(size=11)),
+        annotations=[
+            dict(
+                text=f"<b>{fmt_currency(res['total_revenue'], symbol, compact=True)}</b><br><span style='font-size:10px;color:#6B7280'>Total</span>",
+                x=0.5,
+                y=0.5,
+                showarrow=False,
+                font=dict(size=15, color="#111827"),
+            )
+        ],
     )
     st.plotly_chart(fig, width="stretch")
 

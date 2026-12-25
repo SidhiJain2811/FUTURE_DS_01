@@ -58,7 +58,7 @@ def style_plotly(fig: go.Figure, height: int = 360, title: str = "") -> go.Figur
     fig.update_layout(
         title=dict(text=title, font=dict(size=14, color="#111827", family="Inter, Segoe UI, sans-serif"), x=0, xanchor="left") if title else None,
         height=height,
-        margin=dict(l=14, r=14, t=42 if title else 18, b=28),
+        margin=dict(l=16, r=16, t=44 if title else 20, b=38),
         paper_bgcolor="#FFFFFF",
         plot_bgcolor="#FFFFFF",
         font=dict(family="Inter, Segoe UI, sans-serif", size=12, color="#374151"),

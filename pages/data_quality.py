@@ -54,7 +54,17 @@ with st.expander("Score breakdown formula", expanded=False):
 st.markdown("### Detected issues")
 issues = audit["issues"]
 if issues:
-    st.dataframe(issues, width="stretch", hide_index=True)
+    display_issues = [
+        {
+            "Severity": str(row["severity"]).capitalize(),
+            "Check": row["check"],
+            "Column": row["column"],
+            "Count": int(row["count"]),
+            "Detail": row["detail"],
+        }
+        for row in issues
+    ]
+    st.dataframe(display_issues, width="stretch", hide_index=True)
 else:
     st.success("No structural, duplicate, missing-value, or parsing issues were detected in mapped columns.")
 

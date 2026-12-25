@@ -81,7 +81,7 @@ def render_page_header(title: str, subtitle: str, eyebrow: str = "") -> None:
     )
 
 
-def render_kpi_card(kpi: KPIResult, symbol: str, compact: bool = True) -> None:
+def render_kpi_card(kpi: KPIResult, symbol: str, compact: bool = True, primary: bool = False) -> None:
     if not kpi.available or kpi.value is None:
         value_text = "N/A"
         cls = "ss-kpi-value ss-kpi-muted"
@@ -96,9 +96,10 @@ def render_kpi_card(kpi: KPIResult, symbol: str, compact: bool = True) -> None:
             value_text = fmt_percent(kpi.value, decimals=1)
         foot = kpi.formula + (f" · {kpi.note}" if kpi.note else "")
 
+    card_cls = "ss-kpi-card ss-kpi-primary" if primary else "ss-kpi-card"
     st.markdown(
         f"""
-        <div class="ss-kpi-card">
+        <div class="{card_cls}">
             <div class="ss-kpi-label">{html.escape(kpi.label)}</div>
             <div class="{cls}">{html.escape(value_text)}</div>
             <div class="ss-kpi-foot">{html.escape(foot)}</div>

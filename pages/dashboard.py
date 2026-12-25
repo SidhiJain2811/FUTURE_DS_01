@@ -4,6 +4,7 @@ import plotly.express as px
 import streamlit as st
 
 from modules.category_analysis import analyze_categories
+from modules.data_cleaner import inspect_data_quality
 from modules.kpi_calculator import calculate_kpis, compare_periods, get_dataset_date_bounds
 from modules.product_analysis import analyze_products
 from modules.regional_analysis import analyze_regions
@@ -32,10 +33,19 @@ filtered_df = render_filter_bar(df, mapping, key_prefix="dash")
 
 kpis = calculate_kpis(filtered_df, mapping)
 
+if not st.session_state.get("cleaning_applied"):
+    _q = inspect_data_quality(df, mapping, dayfirst=st.session_state.get("dayfirst_dates", False))
+    _n_issues = len(_q["issues"])
+    if _n_issues > 0:
+        st.markdown(
+            f'<div class="ss-nudge">Viewing raw upload ({_n_issues} data quality item(s) detected, such as duplicates, missing values, invalid dates, or inconsistent casing). Open <strong>Data Quality &amp; Cleaning</strong> to review before final reporting.</div>',
+            unsafe_allow_html=True,
+        )
+
 r1 = st.columns(4)
 for col, key in zip(r1, ("total_revenue", "total_orders", "total_units", "total_profit")):
     with col:
-        render_kpi_card(kpis[key], symbol)
+        render_kpi_card(kpis[key], symbol, primary=(key == "total_revenue"))
 
 r2 = st.columns(3)
 for col, key in zip(r2, ("aov", "asp", "profit_margin")):
@@ -82,6 +92,15 @@ with c_right:
         fig.update_layout(
             showlegend=True,
             legend=dict(orientation="h", yanchor="top", y=-0.04, xanchor="center", x=0.5, font=dict(size=11)),
+            annotations=[
+                dict(
+                    text=f"<b>{fmt_currency(cats['total_revenue'], symbol, compact=True)}</b><br><span style='font-size:10px;color:#6B7280'>Total</span>",
+                    x=0.5,
+                    y=0.5,
+                    showarrow=False,
+                    font=dict(size=15, color="#111827"),
+                )
+            ],
         )
         st.plotly_chart(fig, width="stretch")
     else:

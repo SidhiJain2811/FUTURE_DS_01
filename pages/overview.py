@@ -2,7 +2,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from modules.column_mapper import detect_columns, get_active_mapping, get_missing_capabilities
+from modules.column_mapper import FIELD_SPEC_MAP, detect_columns, get_active_mapping, get_missing_capabilities
 from modules.data_cleaner import inspect_data_quality
 from modules.data_loader import DatasetLoadError, load_dataset
 from modules.kpi_calculator import calculate_kpis
@@ -16,7 +16,7 @@ from utils.ui import (
 
 render_page_header(
     "SmartSales AI",
-    "Upload any company's CSV or Excel sales export to validate data quality, track KPIs, explore trends, and export a client-ready report.",
+    "Upload any company's CSV or Excel sales file to check data quality, explore KPIs and trends, and download a formatted report.",
     eyebrow="FUTURE_DS_01 · Business Sales Performance Analytics",
 )
 
@@ -108,7 +108,7 @@ else:
     row1 = st.columns(4)
     for col, key in zip(row1, ("total_revenue", "total_orders", "total_units", "total_profit")):
         with col:
-            render_kpi_card(kpis[key], symbol)
+            render_kpi_card(kpis[key], symbol, primary=(key == "total_revenue"))
 
     c1, c2 = st.columns([1.2, 1])
     with c1:
@@ -128,7 +128,13 @@ else:
         st.markdown(f"#### Mapped fields ({len(active_map)})")
         if active_map:
             st.dataframe(
-                [{"Analytical Field": k.replace("_", " ").title(), "Source Column": v} for k, v in active_map.items()],
+                [
+                    {
+                        "Analytical Field": FIELD_SPEC_MAP[k].label if k in FIELD_SPEC_MAP else k.replace("_", " ").title(),
+                        "Source Column": v,
+                    }
+                    for k, v in active_map.items()
+                ],
                 width="stretch",
                 hide_index=True,
             )

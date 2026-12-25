@@ -129,12 +129,22 @@ The 10 tests in `tests/test_analysis.py` cover a standard dataset, missing value
 
 ## Screenshots
 
-*(Add screenshots from your local run to `assets/screenshots/` and embed them here before submitting.)*
+Sample results generated using the included synthetic `sample_sales.csv` dataset (1,170 rows across 24 months):
 
-- Overview / landing screen
-- Data Quality & Cleaning page
-- Sales Dashboard with charts
-- Business Insights page
+### Overview (after loading sample data)
+![Overview](assets/screenshots/overview.png)
+
+### Sales Dashboard
+![Sales Dashboard](assets/screenshots/sales_dashboard.png)
+
+### Data Quality & Cleaning
+![Data Quality & Cleaning](assets/screenshots/data_quality.png)
+
+### Revenue Trends
+![Revenue Trends](assets/screenshots/revenue_trends.png)
+
+### AI Business Insights
+![AI Business Insights](assets/screenshots/insights.png)
 
 ## Known limitations
 

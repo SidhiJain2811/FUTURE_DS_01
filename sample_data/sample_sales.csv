@@ -1,0 +1,1171 @@
+Order ID,Order Date,Product Name,Category,Quantity,Unit Price,Sales,Profit,Region,State,City,Customer ID
+ORD-10771,2025-02-25,Portable SSD 1TB,Accessories,5,109.0,545.0,152.97,South,Texas,Austin,CUST-1258
+ORD-10444,2025-09-02,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,7.38,East,New York,New York,CUST-1056
+ORD-10226,2024-09-22,Filing Cabinet 3-Drawer,Furniture,3,219.0,657.0,106.25,West,California,San Francisco,CUST-1016
+ORD-10727,2025-04-04,Heavy-Duty Stapler,Office Supplies,1,24.7,24.7,8.38,West,California,San Francisco,CUST-1258
+ORD-10236,2024-06-27,Whiteboard Marker Set,Office Supplies,2,19.8,39.6,13.66,West,Washington,Seattle,CUST-1237
+ORD-10349,2025-11-10,Braided HDMI Cable 2m,Accessories,6,15.2,91.2,44.43,West,California,San Francisco,CUST-1162
+ORD-10500,2024-04-04,Standing Desk 60in,Furniture,2,549.0,1098.0,266.27,East,Massachusetts,Boston,CUST-1143
+ORD-10179,2025-06-01,Portable SSD 1TB,Accessories,5,92.65,463.25,93.36,West,California,San Francisco,CUST-1004
+ORD-10296,2025-05-25,Laptop Sleeve 14in,Accessories,3,34.0,102.0,43.68,West,California,San Francisco,CUST-1212
+ORD-10345,2024-12-13,Whiteboard Marker Set,Office Supplies,5,22.0,110.0,44.94,East,New York,New York,CUST-1133
+ORD-10300,2025-10-17,Heavy-Duty Stapler,Office Supplies,1,23.4,23.4,6.8,East,New York,New York,CUST-1062
+ORD-10123,2025-07-10,Standing Desk 60in,Furniture,1,549.0,549.0,136.85,West,California,San Francisco,CUST-1170
+ORD-10492,2024-12-23,Heavy-Duty Stapler,Office Supplies,2,22.1,44.2,13.44,East,Massachusetts,Boston,CUST-1168
+ORD-10786,2024-03-15,Noise-Cancel Headset,Electronics,3,149.0,447.0,112.09,West,Washington,Seattle,CUST-1006
+ORD-10562,2025-02-12,ErgoMesh Office Chair,Furniture,2,369.55,739.1,162.82,South,Florida,Miami,CUST-1079
+ORD-10024,2025-10-11,27-inch QHD Monitor,Electronics,1,312.55,312.55,76.21,West,California,Los Angeles,CUST-1023
+ORD-10078,2025-07-24,ProBook 14 Laptop,Electronics,1,949.0,949.0,195.86,South,Florida,Miami,CUST-1135
+ORD-10162,2025-07-31,Ergonomic Mouse Pad,Accessories,1,17.1,17.1,6.96,South,Florida,Miami,CUST-1168
+ORD-10021,2025-08-06,Portable SSD 1TB,Accessories,1,92.65,92.65,19.38,East,Massachusetts,Boston,CUST-1162
+ORD-10704,2025-02-20,Wireless Mech Keyboard,Electronics,3,119.0,357.0,111.82,East,Massachusetts,Boston,CUST-1030
+ORD-10447,2025-11-27,Dual Monitor Arm,Furniture,2,116.1,232.2,61.89,South,Georgia,Atlanta,CUST-1163
+ORD-10630,2024-08-21,27-inch QHD Monitor,Electronics,2,329.0,658.0,141.95,West,California,San Francisco,CUST-1169
+ORD-10405,2025-09-18,Portable SSD 1TB,Accessories,1,109.0,109.0,27.08,East,Massachusetts,Boston,CUST-1014
+ORD-10479,2025-12-19,Heavy-Duty Stapler,Office Supplies,1,23.4,23.4,7.29,East,New York,New York,CUST-1199
+ORD-10134,2025-12-27,Ergonomic Mouse Pad,Accessories,5,19.0,95.0,43.7,Midwest,Illinois,Chicago,CUST-1141
+ORD-10391,2025-02-13,Wireless Mech Keyboard,Electronics,3,113.05,339.15,98.81,West,California,Los Angeles,CUST-1049
+ORD-10045,2025-04-17,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,28.99,West,California,Los Angeles,CUST-1195
+ORD-10123,2025-04-13,Standing Desk 60in,Furniture,4,549.0,2196.0,559.25,West,California,Los Angeles,CUST-1204
+ORD-10519,2025-03-10,USB-C Docking Station,Electronics,3,179.0,537.0,150.3,West,California,Los Angeles,CUST-1057
+ORD-10762,2024-12-23,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.43,East,Massachusetts,Boston,CUST-1204
+ORD-10459,2024-12-30,Dual Monitor Arm,Furniture,3,116.1,348.3,103.32,West,Washington,Seattle,CUST-1173
+ORD-10272,2025-12-27,Gel Pen Pack (24ct),Office Supplies,4,17.1,68.4,27.2,East,New York,New York,CUST-1239
+ORD-10622,2025-07-21,ErgoMesh Office Chair,Furniture,4,389.0,1556.0,344.93,West,California,Los Angeles,CUST-1071
+ORD-10293,2025-11-23,Braided HDMI Cable 2m,Accessories,5,14.4,72.0,31.63,West,California,San Francisco,CUST-1081
+ORD-10250,2024-03-20,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,333.45,Midwest,Ohio,Columbus,CUST-1172
+ORD-10648,2025-01-21,Dual Monitor Arm,Furniture,1,129.0,129.0,40.47,West,Washington,Seattle,CUST-1008
+ORD-10133,2025-04-05,Noise-Cancel Headset,Electronics,4,134.1,536.4,137.42,East,New York,New York,CUST-1094
+ORD-10278,2025-08-22,Laptop Sleeve 14in,Accessories,1,28.9,28.9,11.54,South,Florida,Miami,CUST-1037
+ORD-10301,2024-11-26,Portable SSD 1TB,Accessories,4,98.1,392.4,100.26,East,Pennsylvania,Philadelphia,CUST-1215
+ORD-10306,2024-07-23,Conference Side Table,Furniture,3,279.0,837.0,-27.49,South,Texas,Austin,CUST-1152
+ORD-10513,2025-09-03,ErgoMesh Office Chair,Furniture,-1,389.0,-1167.0,-326.24,Midwest,Ohio,Columbus,CUST-1061
+ORD-10353,2025-03-05,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.02,West,Washington,Seattle,CUST-1118
+ORD-10597,2024-04-11,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,27.19,East,New York,New York,CUST-1123
+ORD-10588,2025-01-13,Noise-Cancel Headset,Electronics,1,149.0,149.0,49.06,West,California,San Francisco,CUST-1156
+ORD-10708,2024-04-30,Filing Cabinet 3-Drawer,Furniture,1,186.15,186.15,15.45,East,New York,New York,CUST-1202
+ORD-10571,2024-07-25,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,7.35,South,Florida,Miami,CUST-1222
+ORD-10518,2025-05-27,Wireless Mech Keyboard,Electronics,1,107.1,107.1,33.85,East,New York,New York,CUST-1112
+ORD-10300,2024-01-05,Heavy-Duty Stapler,Office Supplies,4,24.7,98.8,36.7,West,California,San Francisco,CUST-1091
+ORD-10738,2025-07-11,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,8.37,East,New York,New York,CUST-1219
+ORD-10618,2025-06-03,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.66,West,California,San Francisco,CUST-1104
+ORD-10301,2025-12-10,Laser Toner Cartridge,Office Supplies,6,75.05,450.3,171.96,West,California,Los Angeles,CUST-1071
+ORD-10258,2025-11-07,Gel Pen Pack (24ct),Office Supplies,1,17.1,17.1,6.96,East,Massachusetts,Boston,CUST-1229
+ORD-10300,2025-11-19,Whiteboard Marker Set,Office Supplies,2,19.8,39.6,15.9,South,Texas,Austin,CUST-1069
+ORD-10722,2024-10-14,27-inch QHD Monitor,Electronics,1,329.0,329.0,67.17,West,California,Los Angeles,CUST-1165
+ORD-10111,2025-07-25,Portable SSD 1TB,Accessories,4,109.0,436.0,103.12,West,California,Los Angeles,CUST-1073
+ORD-10431,2024-11-05,27-inch QHD Monitor,Electronics,3,329.0,987.0,232.44,West,Washington,Seattle,CUST-1013
+ORD-10727,2025-02-11,Ergonomic Mouse Pad,Accessories,6,19.0,114.0,54.15,East,New York,New York,CUST-1197
+ORD-10579,2024-11-21,Ergonomic Mouse Pad,Accessories,4,19.0,76.0,39.18,South,Georgia,Atlanta,CUST-1227
+ORD-10227,2025-03-15,Webcam Privacy Cover,Accessories,3,10.45,31.35,16.42,West,California,San Francisco,CUST-1185
+ORD-10706,2024-01-08,Dual Monitor Arm,Furniture,6,109.65,657.9,189.85,South,Texas,Austin,CUST-1022
+ORD-10223,2024-11-13,Noise-Cancel Headset,Electronics,2,141.55,283.1,77.69,Midwest,Illinois,Chicago,CUST-1034
+ORD-10361,2025-12-18,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.55,West,California,Los Angeles,CUST-1243
+ORD-10313,2025-11-29,USB-C Docking Station,Electronics,2,161.1,322.2,91.16,West,Washington,Seattle,CUST-1013
+ORD-10230,2024-03-20,27-inch QHD Monitor,Electronics,1,296.1,296.1,69.14,West,California,San Francisco,CUST-1206
+ORD-10678,2024-09-03,Wireless Mech Keyboard,Electronics,1,101.15,101.15,23.75,West,California,San Francisco,CUST-1168
+ORD-10364,2025-04-12,Webcam Privacy Cover,Accessories,2,9.35,18.7,9.23,East,Massachusetts,Boston,CUST-1159
+ORD-10448,2024-06-06,Noise-Cancel Headset,Electronics,1,149.0,149.0,44.98,South,Georgia,Atlanta,CUST-1074
+ORD-10478,2024-10-23,USB-C Docking Station,Electronics,1,179.0,179.0,58.66,East,New York,New York,CUST-1167
+ORD-10475,2025-12-09,Laptop Sleeve 14in,Accessories,2,34.0,68.0,31.97,West,California,Los Angeles,CUST-1155
+ORD-10232,2025-10-13,ProBook 14 Laptop,Electronics,1,949.0,949.0,209.61,Midwest,Illinois,Chicago,CUST-1005
+ORD-10651,2025-11-04,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,8.78,East,Massachusetts,Boston,CUST-1256
+ORD-10574,2024-10-21,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.17,East,New York,New York,
+ORD-10381,2025-07-10,Filing Cabinet 3-Drawer,Furniture,4,197.1,788.4,101.04,South,Texas,Austin,CUST-1036
+ORD-10531,2024-10-08,Laser Toner Cartridge,Office Supplies,1,67.15,67.15,22.94,West,California,San Francisco,CUST-1216
+ORD-10120,2024-10-22,Dual Monitor Arm,Furniture,2,116.1,232.2,63.06,West,California,San Francisco,CUST-1057
+ORD-10231,2025-04-21,Wireless Mech Keyboard,Electronics,2,119.0,238.0,78.42,West,California,Los Angeles,CUST-1150
+ORD-10461,2025-12-13,Wireless Mech Keyboard,Electronics,3,119.0,357.0,129.07,West,California,Los Angeles,CUST-1166
+ORD-10310,2025-11-21,Noise-Cancel Headset,Electronics,1,149.0,149.0,44.36,South,Texas,Austin,CUST-1155
+ORD-10804,2025-11-10,Portable SSD 1TB,Accessories,2,109.0,218.0,62.1,South,Georgia,Atlanta,CUST-1011
+ORD-10548,2024-07-22,27-inch QHD Monitor,Electronics,2,312.55,625.1,140.98,South,Florida,Miami,CUST-1077
+ORD-10121,2024-12-27,Wireless Mech Keyboard,Electronics,2,119.0,238.0,72.69,East,New York,New York,CUST-1260
+ORD-10260,2025-07-08,Dual Monitor Arm,Furniture,2,122.55,245.1,79.16,South,Texas,Austin,CUST-1215
+ORD-10586,2025-05-02,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,14.93,West,California,San Francisco,CUST-1203
+ORD-10577,2024-11-29,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,17.19,South,Texas,Austin,CUST-1187
+ORD-10746,2024-09-07,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,9.3,East,New York,New York,CUST-1072
+ORD-10638,2024-04-16,Portable SSD 1TB,Accessories,2,109.0,218.0,53.61,West,California,San Francisco,CUST-1198
+ORD-10193,2024-09-09,Portable SSD 1TB,Accessories,1,109.0,109.0,26.25,East,New York,New York,CUST-1004
+ORD-10332,2024-06-02,Portable SSD 1TB,Accessories,2,98.1,196.2,44.2,West,California,San Francisco,CUST-1061
+ORD-10135,2025-07-31,Wireless Mech Keyboard,Electronics,1,101.15,101.15,29.76,South,Georgia,Atlanta,CUST-1136
+ORD-10679,2025-01-21,Braided HDMI Cable 2m,Accessories,6,15.2,91.2,47.62,South,Texas,Austin,CUST-1115
+ORD-10476,2025-11-06,USB-C Docking Station,Electronics,4,152.15,608.6,164.32,West,California,San Francisco,CUST-1243
+ORD-10603,2025-09-05,Noise-Cancel Headset,Electronics,3,149.0,447.0,133.52,Midwest,Illinois,Chicago,CUST-1003
+ORD-10003,2025-08-26,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,282.68,South,Georgia,Atlanta,CUST-1111
+ORD-10773,2025-02-28,Copy Paper Case (10 reams),Office Supplies,4,43.2,172.8,29.48,West,California,San Francisco,CUST-1163
+ORD-10017,2024-05-23,Dual Monitor Arm,Furniture,4,129.0,516.0,162.77,West,California,Los Angeles,CUST-1051
+ORD-10343,2025-09-05,Portable SSD 1TB,Accessories,1,109.0,109.0,28.21,East,Pennsylvania,Philadelphia,CUST-1001
+ORD-10471,2024-07-26,Gel Pen Pack (24ct),Office Supplies,1,15.3,15.3,5.79,South,Florida,Miami,CUST-1071
+ORD-10200,2024-12-22,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.22,East,New York,New York,CUST-1059
+ORD-10619,2025-03-04,27-inch QHD Monitor,Electronics,2,329.0,658.0,165.22,West,California,San Francisco,CUST-1118
+ORD-10154,2024-02-23,Laptop Sleeve 14in,Accessories,1,34.0,34.0,14.29,West,Washington,Seattle,CUST-1081
+ORD-10208,2025-01-28,Laptop Sleeve 14in,Accessories,2,32.3,64.6,28.2,East,New York,New York,CUST-1043
+ORD-10502,2025-06-07,Noise-Cancel Headset,Electronics,3,141.55,424.65,109.16,West,Washington,Seattle,CUST-1191
+ORD-10593,2024-05-06,Portable SSD 1TB,Accessories,2,109.0,218.0,66.84,West,California,San Francisco,CUST-1097
+ORD-10204,2025-07-03,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,6.95,West,Washington,Seattle,CUST-1161
+ORD-10078,2025-11-25,Noise-Cancel Headset,Electronics,3,126.65,379.95,88.99,South,Texas,Austin,CUST-1159
+ORD-10549,2025-01-11,ProBook 14 Laptop,Electronics,3,901.55,2704.65,566.27,East,New York,New York,CUST-1233
+ORD-10677,2025-12-24,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,8.86,Midwest,Ohio,Columbus,CUST-1247
+ORD-10322,2024-01-20,Webcam Privacy Cover,Accessories,2,9.9,19.8,9.54,South,Florida,Miami,CUST-1019
+ORD-10780,2025-06-14,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,7.31,West,California,San Francisco,CUST-1071
+ORD-10168,2024-02-04,27-inch QHD Monitor,Electronics,1,329.0,329.0,76.39,East,Pennsylvania,Philadelphia,CUST-1120
+ORD-10053,2025-04-06,Portable SSD 1TB,Accessories,3,109.0,327.0,75.96,East,New York,New York,CUST-1167
+ORD-10398,2024-11-25,Whiteboard Marker Set,Office Supplies,3,20.9,62.7,22.01,East,Massachusetts,Boston,CUST-1120
+ORD-10512,2025-05-11,ErgoMesh Office Chair,Furniture,1,389.0,389.0,101.25,Midwest,Illinois,Chicago,CUST-1097
+ORD-10469,2024-01-17,27-inch QHD Monitor,Electronics,2,329.0,658.0,174.09,West,California,San Francisco,CUST-1235
+ORD-10101,2024-02-13,Wireless Mech Keyboard,Electronics,4,107.1,428.4,123.95,East,New York,New York,CUST-1208
+ORD-10450,2025-07-13,27-inch QHD Monitor,Electronics,2,279.65,559.3,90.6,West,California,San Francisco,CUST-1247
+ORD-10599,2025-07-22,Webcam Privacy Cover,Accessories,2,11.0,22.0,12.71,West,California,San Francisco,CUST-1257
+ORD-10498,2024-10-23,Noise-Cancel Headset,Electronics,4,126.65,506.6,129.21,Midwest,Ohio,Columbus,CUST-1227
+ORD-10765,2025-03-14,ErgoMesh Office Chair,Furniture,1,369.55,369.55,87.22,South,Texas,Austin,CUST-1083
+ORD-10814,2025-01-19,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,18.25,West,California,San Francisco,CUST-1184
+ORD-10291,2024-12-16,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,8.42,West,Washington,Seattle,CUST-1245
+ORD-10636,2024-06-06,Portable SSD 1TB,Accessories,5,98.1,490.5,124.76,East,New York,New York,CUST-1196
+ORD-10153,2024-03-21,Filing Cabinet 3-Drawer,Furniture,3,219.0,657.0,76.32,East,New York,New York,CUST-1139
+ORD-10264,2024-12-05,Laptop Sleeve 14in,Accessories,5,34.0,170.0,71.68,West,California,San Francisco,CUST-1156
+ORD-10189,2024-11-11,USB-C Docking Station,Electronics,1,179.0,179.0,54.5,South,Texas,Austin,CUST-1209
+ORD-10307,2025-07-28,Conference Side Table,Furniture,3,279.0,837.0,-21.66,East,New York,New York,CUST-1199
+ORD-10820,2024-01-01,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.52,South,Georgia,Atlanta,CUST-1013
+ORD-10136,2025-08-08,Laptop Sleeve 14in,Accessories,4,30.6,122.4,48.74,East,Massachusetts,Boston,CUST-1155
+ORD-10537,2024-09-19,Dual Monitor Arm,Furniture,1,129.0,129.0,36.41,West,California,Los Angeles,CUST-1159
+ORD-10254,2025-09-20,ErgoMesh Office Chair,Furniture,2,369.55,739.1,155.26,East,New York,New York,CUST-1052
+ORD-10210,2024-04-25,Braided HDMI Cable 2m,Accessories,4,16.0,64.0,33.5,West,California,Los Angeles,CUST-1022
+ORD-10583,2025-07-07,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.65,West,California,San Francisco,CUST-1082
+ORD-10129,2025-01-14,Webcam Privacy Cover,Accessories,1,11.0,11.0,5.96,South,Texas,Austin,CUST-1143
+ORD-10114,2024-06-06,Portable SSD 1TB,Accessories,4,109.0,436.0,125.43,South,Florida,Miami,CUST-1023
+ORD-10544,2025-10-21,Wireless Mech Keyboard,Electronics,4,113.05,452.2,142.53,West,California,San Francisco,CUST-1212
+ORD-10556,2025-12-23,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.97,West,California,San Francisco,CUST-1249
+ORD-10454,2025-04-29,Conference Side Table,Furniture,4,251.1,1004.4,-143.44,East,Massachusetts,Boston,CUST-1249
+ORD-10650,2024-04-18,Gel Pen Pack (24ct),Office Supplies,3,18.0,54.0,23.28,West,California,San Francisco,CUST-1235
+ORD-10523,2024-06-21,Laser Toner Cartridge,Office Supplies,1,75.05,75.05,24.57,Midwest,Ohio,Columbus,CUST-1218
+ORD-10434,2024-11-15,Standing Desk 60in,Furniture,1,549.0,549.0,122.2,West,California,Los Angeles,CUST-1226
+ORD-10346,2025-10-10,Dual Monitor Arm,Furniture,4,122.55,490.2,163.7,West,California,Los Angeles,CUST-1005
+ORD-10292,2025-11-16,Portable SSD 1TB,Accessories,1,92.65,92.65,20.44,East,New York,New York,CUST-1247
+ORD-10008,2025-05-26,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.57,Midwest,Illinois,Chicago,CUST-1135
+ORD-10493,2025-11-12,Whiteboard Marker Set,Office Supplies,2,19.8,39.6,13.29,South,Florida,Miami,CUST-1157
+ORD-10399,2024-08-04,Filing Cabinet 3-Drawer,Furniture,2,197.1,394.2,44.7,East,New York,New York,CUST-1073
+ORD-10662,2025-01-17,Webcam Privacy Cover,Accessories,1,11.0,11.0,6.48,West,California,Los Angeles,CUST-1064
+ORD-10034,2024-11-04,Conference Side Table,Furniture,1,265.05,265.05,-15.81,South,Florida,Miami,CUST-1165
+ORD-10496,2024-04-29,Noise-Cancel Headset,Electronics,2,149.0,298.0,78.9,West,California,Los Angeles,CUST-1018
+ORD-10418,2025-10-24,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.76,West,California,San Francisco,CUST-1153
+ORD-10369,2024-03-11,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,18.75,West,California,Los Angeles,CUST-1252
+ORD-10205,2025-08-27,USB-C Docking Station,Electronics,1,179.0,179.0,50.95,West,California,San Francisco,CUST-1073
+ORD-10525,2025-12-05,Wireless Mech Keyboard,Electronics,2,119.0,238.0,89.91,West,California,San Francisco,CUST-1196
+ORD-10011,2024-06-05,Ergonomic Mouse Pad,Accessories,5,17.1,85.5,35.99,West,California,San Francisco,CUST-1010
+ORD-10119,2025-05-29,Wireless Mech Keyboard,Electronics,2,119.0,238.0,77.47,West,Washington,Seattle,CUST-1051
+ORD-10784,2025-01-17,27-inch QHD Monitor,Electronics,6,329.0,1974.0,487.48,East,New York,New York,CUST-1151
+ORD-10402,2025-05-28,Filing Cabinet 3-Drawer,Furniture,4,219.0,876.0,153.77,West,California,San Francisco,CUST-1116
+ORD-10472,2024-08-06,USB-C Docking Station,Electronics,1,170.05,170.05,44.37,West,Washington,Seattle,CUST-1190
+ORD-10485,2024-04-02,ErgoMesh Office Chair,Furniture,3,350.1,1050.3,246.59,East,Pennsylvania,Philadelphia,CUST-1013
+ORD-10057,2024-05-02,Standing Desk 60in,Furniture,1,521.55,521.55,93.68,East,Pennsylvania,Philadelphia,CUST-1145
+ORD-10311,2025-08-09,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,60.3,West,California,San Francisco,CUST-1259
+ORD-10221,2024-11-20,Webcam Privacy Cover,Accessories,2,9.9,19.8,10.29,South,Georgia,Atlanta,CUST-1242
+ORD-10455,2025-11-26,ErgoMesh Office Chair,Furniture,1,330.65,330.65,72.69,South,Texas,Austin,CUST-1028
+ORD-10791,2024-11-07,Copy Paper Case (10 reams),Office Supplies,2,43.2,86.4,14.43,West,California,Los Angeles,CUST-1253
+ORD-10571,2025-05-22,Braided HDMI Cable 2m,Accessories,6,16.0,96.0,49.82,East,Massachusetts,Boston,CUST-1249
+ORD-10147,2025-06-11,Laser Toner Cartridge,Office Supplies,1,71.1,71.1,25.18,Midwest,Illinois,Chicago,CUST-1154
+ORD-10071,2024-02-07,Laser Toner Cartridge,Office Supplies,4,75.05,300.2,97.71,Midwest,Illinois,Chicago,CUST-1234
+ORD-10600,2024-05-25,Dual Monitor Arm,Furniture,2,122.55,245.1,81.96,Midwest,Ohio,Columbus,CUST-1232
+ORD-10535,2025-02-15,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.48,East,New York,New York,CUST-1096
+ORD-10240,2024-06-25,Filing Cabinet 3-Drawer,Furniture,1,219.0,219.0,22.51,South,Georgia,Atlanta,CUST-1126
+ORD-10404,2024-11-12,Noise-Cancel Headset,Electronics,2,149.0,298.0,90.14,South,Georgia,Atlanta,CUST-1081
+ORD-10002,2024-02-02,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,14.05,West,California,Los Angeles,CUST-1215
+ORD-10533,2025-10-12,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,7.74,South,Texas,Austin,CUST-1206
+ORD-10695,2025-09-05,Whiteboard Marker Set,Office Supplies,4,22.0,88.0,32.84,West,California,San Francisco,CUST-1106
+ORD-10467,2024-01-04,Laptop Sleeve 14in,Accessories,1,30.6,30.6,13.76,East,Pennsylvania,Philadelphia,CUST-1184
+ORD-10655,2024-12-02,27-inch QHD Monitor,Electronics,2,312.55,625.1,143.36,West,California,Los Angeles,CUST-1148
+ORD-10384,2025-12-26,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.63,East,Massachusetts,Boston,CUST-1040
+ORD-10426,2024-12-12,Laptop Sleeve 14in,Accessories,4,28.9,115.6,42.0,East,New York,New York,CUST-1080
+ORD-10228,2025-08-03,USB-C Docking Station,Electronics,5,152.15,760.75,198.04,West,California,San Francisco,CUST-1117
+ORD-10072,2024-05-27,Noise-Cancel Headset,Electronics,1,149.0,149.0,41.29,East,Pennsylvania,Philadelphia,CUST-1204
+ORD-10073,2024-12-06,Dual Monitor Arm,Furniture,3,122.55,367.65,123.44,Midwest,Illinois,Chicago,CUST-1052
+ORD-10536,2025-02-24,Wireless Mech Keyboard,Electronics,3,113.05,339.15,101.36,South,Florida,Miami,CUST-1147
+ORD-10308,2025-10-10,Webcam Privacy Cover,Accessories,2,9.9,19.8,9.52,East,Massachusetts,Boston,CUST-1100
+ORD-10615,2024-12-17,Heavy-Duty Stapler,Office Supplies,2,23.4,46.8,14.53,West,California,Los Angeles,CUST-1125
+ORD-10270,2024-06-15,Dual Monitor Arm,Furniture,3,109.65,328.95,75.34,West,California,Los Angeles,CUST-1210
+ORD-10657,2024-10-24,Standing Desk 60in,Furniture,1,549.0,549.0,117.54,East,Massachusetts,Boston,CUST-1240
+ORD-10481,2025-04-21,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,30.67,West,California,San Francisco,CUST-1088
+ORD-10126,2025-03-30,Copy Paper Case (10 reams),Office Supplies,2,45.6,91.2,13.63,West,California,San Francisco,CUST-1030
+ORD-10520,2025-05-22,27-inch QHD Monitor,Electronics,1,312.55,312.55,58.37,East,New York,New York,CUST-1146
+ORD-10836,2024-04-16,Copy Paper Case (10 reams),Office Supplies,2,48.0,96.0,20.4,East,New York,New York,CUST-1117
+ORD-10252,2025-08-14,ErgoMesh Office Chair,Furniture,2,389.0,778.0,189.52,East,Pennsylvania,Philadelphia,CUST-1164
+ORD-10668,2024-12-18,Standing Desk 60in,Furniture,5,521.55,2607.75,556.55,West,California,Los Angeles,CUST-1004
+ORD-10830,2025-05-17,Standing Desk 60in,Furniture,3,521.55,1564.65,348.3,West,California,Los Angeles,CUST-1099
+ORD-10122,2025-07-13,Whiteboard Marker Set,Office Supplies,6,20.9,125.4,49.91,East,Massachusetts,Boston,CUST-1070
+ORD-10585,2024-08-29,Braided HDMI Cable 2m,Accessories,4,16.0,64.0,32.51,East,New York,New York,CUST-1146
+ORD-10401,2025-06-26,ErgoMesh Office Chair,Furniture,1,330.65,330.65,59.73,East,New York,New York,CUST-1155
+ORD-10248,2025-03-23,ErgoMesh Office Chair,Furniture,3,350.1,1050.3,242.08,East,Massachusetts,Boston,CUST-1183
+ORD-10760,2024-09-26,27-inch QHD Monitor,Electronics,3,329.0,987.0,252.65,West,California,San Francisco,CUST-1005
+ORD-10192,2024-11-04,ErgoMesh Office Chair,Furniture,2,369.55,739.1,163.7,West,California,San Francisco,CUST-1040
+ORD-10131,2025-11-29,Copy Paper Case (10 reams),Office Supplies,3,43.2,129.6,19.23,Midwest,Ohio,Columbus,CUST-1154
+ORD-10490,2025-01-11,Wireless Mech Keyboard,Electronics,1,113.05,113.05,32.16,South,Florida,Miami,CUST-1201
+ORD-10317,2024-05-19,Conference Side Table,Furniture,6,279.0,1674.0,-127.48,South,Florida,Miami,CUST-1192
+ORD-10419,2024-03-30,ErgoMesh Office Chair,Furniture,1,389.0,389.0,104.6,East,New York,New York,CUST-1091
+ORD-10697,2025-03-31,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,61.38,East,New York,New York,CUST-1108
+ORD-10299,2024-04-26,ProBook 14 Laptop,Electronics,2,806.65,1613.3,289.84,East,Pennsylvania,Philadelphia,CUST-1150
+ORD-10446,2025-11-28,Conference Side Table,Furniture,5,265.05,1325.25,-86.24,West,California,Los Angeles,CUST-1177
+ORD-10523,2025-06-19,Noise-Cancel Headset,Electronics,2,126.65,253.3,58.19,West,California,San Francisco,CUST-1053
+ORD-10565,2025-06-09,USB-C Docking Station,Electronics,2,152.15,304.3,75.46,East,New York,New York,CUST-1130
+ORD-10177,2024-12-26,Laptop Sleeve 14in,Accessories,1,30.6,30.6,13.9,South,Texas,Austin,CUST-1031
+ORD-10043,2025-08-12,Copy Paper Case (10 reams),Office Supplies,1,45.6,45.6,8.93,West,California,San Francisco,CUST-1215
+ORD-10630,2025-03-28,Copy Paper Case (10 reams),Office Supplies,5,48.0,240.0,52.18,East,Massachusetts,Boston,CUST-1041
+ORD-10753,2024-04-09,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.4,South,Georgia,Atlanta,CUST-1196
+ORD-10551,2025-11-17,27-inch QHD Monitor,Electronics,1,296.1,296.1,60.57,East,Massachusetts,Boston,CUST-1155
+ORD-10611,2025-06-16,Portable SSD 1TB,Accessories,2,109.0,218.0,61.05,South,Texas,Austin,CUST-1064
+ORD-10098,2025-06-08,Conference Side Table,Furniture,3,251.1,753.3,-79.9,East,New York,New York,CUST-1158
+ORD-10645,2025-10-12,Noise-Cancel Headset,Electronics,1,126.65,126.65,27.82,West,California,Los Angeles,CUST-1237
+ORD-10450,2024-03-22,Filing Cabinet 3-Drawer,Furniture,2,219.0,438.0,62.14,South,Texas,Austin,CUST-1046
+ORD-10188,2024-03-25,Noise-Cancel Headset,Electronics,3,149.0,447.0,124.65,West,Washington,,CUST-1047
+ORD-10643,2025-02-25,Wireless Mech Keyboard,Electronics,3,107.1,321.3,101.63,Midwest,Ohio,Columbus,CUST-1167
+ORD-10339,2025-06-04,Braided HDMI Cable 2m,Accessories,2,13.6,27.2,12.76,West,Washington,Seattle,CUST-1083
+ORD-10148,2025-06-03,Conference Side Table,Furniture,2,279.0,558.0,-39.36,South,Texas,Austin,CUST-1057
+ORD-10528,2024-04-22,Braided HDMI Cable 2m,Accessories,3,14.4,43.2,20.42,East,New York,New York,CUST-1081
+ORD-10076,2024-09-03,Dual Monitor Arm,Furniture,2,129.0,258.0,81.73,East,Massachusetts,Boston,CUST-1005
+ORD-10787,2024-08-06,Dual Monitor Arm,Furniture,2,122.55,245.1,68.67,South,Florida,Miami,CUST-1109
+ORD-10048,2024-10-16,Webcam Privacy Cover,Accessories,3,10.45,31.35,16.28,Midwest,Illinois,Chicago,CUST-1102
+ORD-10281,2024-03-31,Heavy-Duty Stapler,Office Supplies,2,24.7,49.4,16.21,East,New York,New York,CUST-1020
+ORD-10465,2024-11-13,ProBook 14 Laptop,Electronics,5,806.65,4033.25,539.4,West,California,San Francisco,CUST-1078
+ORD-10552,2024-12-13,Laser Toner Cartridge,Office Supplies,3,75.05,225.15,74.04,West,California,San Francisco,CUST-1060
+ORD-10797,2024-11-15,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.69,East,Pennsylvania,Philadelphia,CUST-1187
+ORD-10590,2025-07-14,Heavy-Duty Stapler,Office Supplies,2,26.0,52.0,18.99,South,Georgia,Atlanta,CUST-1173
+ORD-10345,2024-04-29,Webcam Privacy Cover,Accessories,1,10.45,10.45,5.9,South,Georgia,Atlanta,CUST-1248
+ORD-10294,2025-04-25,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.92,West,California,San Francisco,CUST-1026
+ORD-10508,2024-06-15,Whiteboard Marker Set,Office Supplies,4,22.0,88.0,35.08,West,California,San Francisco,CUST-1028
+ORD-10392,2024-11-03,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.53,South,Florida,Miami,CUST-1172
+ORD-10457,2025-12-23,Ergonomic Mouse Pad,Accessories,4,19.0,76.0,35.2,West,California,Los Angeles,CUST-1230
+ORD-10763,2025-04-10,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.15,West,California,San Francisco,CUST-1017
+ORD-10746,2025-12-16,Laser Toner Cartridge,Office Supplies,2,67.15,134.3,44.07,East,New York,New York,CUST-1147
+ORD-10643,2024-06-10,Conference Side Table,Furniture,-1,279.0,-837.0,-36.96,East,Massachusetts,Boston,CUST-1112
+ORD-10717,2024-10-23,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,9.84,West,California,San Francisco,CUST-1096
+ORD-10248,2024-06-30,ProBook 14 Laptop,Electronics,1,806.65,806.65,141.87,West,Washington,Seattle,CUST-1057
+ORD-10811,2024-03-23,Copy Paper Case (10 reams),Office Supplies,1,40.8,40.8,5.45,West,California,San Francisco,CUST-1217
+ORD-10246,2025-07-31,Laptop Sleeve 14in,Accessories,2,34.0,68.0,31.23,Midwest,Illinois,Chicago,CUST-1047
+ORD-10769,2025-01-17,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,17.52,East,Massachusetts,Boston,CUST-1224
+ORD-10516,2024-09-16,ProBook 14 Laptop,Electronics,3,949.0,2847.0,693.55,West,California,Los Angeles,CUST-1106
+ORD-10526,2024-02-02,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,8.0,West,California,San Francisco,CUST-1019
+ORD-10373,2025-03-29,Standing Desk 60in,Furniture,2,549.0,1098.0,243.42,Midwest,Ohio,Columbus,CUST-1107
+ORD-10456,2024-04-28,Laptop Sleeve 14in,Accessories,1,28.9,28.9,12.38,East,New York,New York,CUST-1120
+ORD-10821,2024-10-17,ProBook 14 Laptop,Electronics,2,949.0,1898.0,420.61,East,New York,New York,CUST-1228
+ORD-10353,2024-10-03,Standing Desk 60in,Furniture,1,466.65,466.65,58.08,South,Florida,Miami,CUST-1005
+ORD-10443,2024-09-06,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.37,Midwest,Ohio,Columbus,CUST-1221
+ORD-10018,2025-07-07,Dual Monitor Arm,Furniture,1,122.55,122.55,36.28,Midwest,Illinois,Chicago,CUST-1206
+ORD-10759,2025-11-26,Portable SSD 1TB,Accessories,6,109.0,654.0,154.79,East,New York,New York,CUST-1212
+ORD-10047,2024-03-11,Dual Monitor Arm,Furniture,1,129.0,129.0,42.53,South,Texas,Austin,CUST-1123
+ORD-10333,2025-11-06,ProBook 14 Laptop,Electronics,5,806.65,4033.25,622.89,East,Massachusetts,Boston,CUST-1216
+ORD-10001,2025-10-16,Dual Monitor Arm,Furniture,1,109.65,109.65,24.2,South,Texas,Austin,CUST-1045
+ORD-10633,2025-06-08,Dual Monitor Arm,Furniture,1,109.65,109.65,25.14,South,Georgia,,CUST-1120
+ORD-10597,2025-08-23,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,17.54,East,New York,New York,CUST-1163
+ORD-10586,2025-08-21,Whiteboard Marker Set,Office Supplies,3,20.9,62.7,25.46,East,New York,New York,CUST-1214
+ORD-10596,2024-04-01,ErgoMesh Office Chair,Furniture,1,389.0,389.0,91.23,Midwest,Illinois,Chicago,CUST-1030
+ORD-10748,2024-10-08,ErgoMesh Office Chair,Furniture,4,350.1,1400.4,312.86,West,California,Los Angeles,CUST-1040
+ORD-10146,2025-02-15,Noise-Cancel Headset,Electronics,3,141.55,424.65,114.25,West,California,San Francisco,CUST-1077
+ORD-10655,2024-10-22,27-inch QHD Monitor,Electronics,5,279.65,1398.25,295.83,West,California,Los Angeles,CUST-1114
+ORD-10251,2024-09-28,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.97,East,Pennsylvania,Philadelphia,CUST-1025
+ORD-10509,2025-03-05,27-inch QHD Monitor,Electronics,1,296.1,296.1,61.03,Midwest,Illinois,Chicago,CUST-1040
+ORD-10217,2024-10-03,Dual Monitor Arm,Furniture,2,109.65,219.3,60.74,East,New York,New York,CUST-1053
+ORD-10108,2024-02-28,Wireless Mech Keyboard,Electronics,2,107.1,214.2,61.21,West,California,Los Angeles,CUST-1022
+ORD-10560,2024-10-02,27-inch QHD Monitor,Electronics,3,312.55,937.65,190.81,West,California,,CUST-1067
+ORD-10779,2025-10-06,Webcam Privacy Cover,Accessories,3,11.0,33.0,17.14,South,Georgia,Atlanta,CUST-1176
+ORD-10610,2025-06-13,Dual Monitor Arm,Furniture,1,122.55,122.55,36.78,South,Georgia,Atlanta,CUST-1162
+ORD-10255,2024-07-13,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.06,East,New York,New York,CUST-1050
+ORD-10351,2025-03-09,Ergonomic Mouse Pad,Accessories,2,16.15,32.3,14.04,East,New York,New York,CUST-1235
+ORD-10568,2024-03-30,USB-C Docking Station,Electronics,4,152.15,608.6,170.49,West,California,San Francisco,CUST-1014
+ORD-10287,2024-06-05,ProBook 14 Laptop,Electronics,1,806.65,806.65,89.2,East,Pennsylvania,Philadelphia,CUST-1139
+ORD-10718,2024-04-27,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,6.96,West,California,Los Angeles,CUST-1053
+ORD-10820,2025-05-19,Gel Pen Pack (24ct),Office Supplies,3,18.0,54.0,23.6,West,California,Los Angeles,CUST-1218
+ORD-10160,2024-06-12,Conference Side Table,Furniture,3,237.15,711.45,-67.03,East,New York,New York,CUST-1152
+ORD-10313,2024-07-29,Heavy-Duty Stapler,Office Supplies,3,26.0,78.0,29.62,South,Texas,Austin,CUST-1079
+ORD-10714,2024-05-16,27-inch QHD Monitor,Electronics,1,329.0,329.0,90.76,South,Texas,Austin,CUST-1137
+ORD-10777,2024-09-08,Gel Pen Pack (24ct),Office Supplies,3,15.3,45.9,15.45,South,Florida,Miami,CUST-1043
+ORD-10342,2025-09-03,ErgoMesh Office Chair,Furniture,3,369.55,1108.65,219.91,South,Texas,Austin,CUST-1147
+ORD-10131,2024-11-07,Noise-Cancel Headset,Electronics,4,141.55,566.2,136.63,West,California,Los Angeles,CUST-1228
+ORD-10427,2025-07-03,27-inch QHD Monitor,Electronics,4,329.0,1316.0,322.68,South,Florida,Miami,CUST-1162
+ORD-10131,2024-12-30,Whiteboard Marker Set,Office Supplies,4,19.8,79.2,26.56,East,Massachusetts,Boston,CUST-1045
+ORD-10357,2025-11-26,Webcam Privacy Cover,Accessories,3,9.9,29.7,14.23,West,California,Los Angeles,CUST-1146
+ORD-10367,2024-06-16,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,7.81,East,Massachusetts,Boston,CUST-1123
+ORD-10173,2025-01-24,Conference Side Table,Furniture,1,251.1,251.1,-18.68,East,Massachusetts,Boston,CUST-1239
+ORD-10670,2024-03-01,Heavy-Duty Stapler,Office Supplies,2,23.4,46.8,13.28,West,California,Los Angeles,CUST-1086
+ORD-10283,2024-12-18,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,16.92,West,California,San Francisco,CUST-1024
+ORD-10331,2025-09-02,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,7.49,West,California,Los Angeles,CUST-1259
+ORD-10513,2024-03-19,ProBook 14 Laptop,Electronics,2,949.0,1898.0,427.59,West,California,San Francisco,CUST-1072
+ORD-10628,2024-03-27,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,18.34,West,California,,CUST-1239
+ORD-10431,2025-05-27,Laptop Sleeve 14in,Accessories,3,30.6,91.8,36.7,West,Washington,Seattle,CUST-1168
+ORD-10468,2024-11-06,Wireless Mech Keyboard,Electronics,2,119.0,238.0,72.93,East,Massachusetts,Boston,CUST-1236
+ORD-10073,2024-12-02,Gel Pen Pack (24ct),Office Supplies,6,15.3,91.8,35.8,South,Florida,Miami,CUST-1250
+ORD-10325,2024-09-26,Gel Pen Pack (24ct),Office Supplies,3,18.0,54.0,24.14,East,Massachusetts,Boston,CUST-1040
+ORD-10748,2024-09-21,Heavy-Duty Stapler,Office Supplies,5,26.0,130.0,51.72,South,Texas,Austin,CUST-1194
+ORD-10576,2024-05-03,Laser Toner Cartridge,Office Supplies,3,79.0,237.0,95.18,East,New York,New York,CUST-1137
+ORD-10413,2025-05-27,Braided HDMI Cable 2m,Accessories,1,15.2,15.2,7.35,South,Texas,Austin,CUST-1013
+ORD-10810,2025-05-29,Noise-Cancel Headset,Electronics,6,126.65,759.9,155.14,South,Texas,Austin,CUST-1101
+ORD-10069,2024-11-01,Laptop Sleeve 14in,Accessories,4,32.3,129.2,56.92,East,Massachusetts,Boston,CUST-1177
+ORD-10446,2025-08-19,Gel Pen Pack (24ct),Office Supplies,4,18.0,72.0,29.16,Midwest,Ohio,Columbus,CUST-1028
+ORD-10740,2025-12-04,Copy Paper Case (10 reams),Office Supplies,4,48.0,192.0,42.87,South,Florida,Miami,CUST-1189
+ORD-10004,2025-12-22,Conference Side Table,Furniture,6,279.0,1674.0,-51.36,East,Pennsylvania,Philadelphia,CUST-1195
+ORD-10563,2025-05-17,Portable SSD 1TB,Accessories,1,92.65,92.65,15.77,Midwest,Illinois,Chicago,CUST-1189
+ORD-10321,2024-12-05,Copy Paper Case (10 reams),Office Supplies,3,45.6,136.8,23.48,East,New York,New York,CUST-1090
+ORD-10232,2024-11-07,Copy Paper Case (10 reams),Office Supplies,2,45.6,91.2,18.91,West,California,Los Angeles,CUST-1101
+ORD-10794,2024-11-22,Heavy-Duty Stapler,Office Supplies,3,22.1,66.3,17.39,South,Texas,Austin,CUST-1124
+ORD-10803,2025-11-13,ErgoMesh Office Chair,Furniture,6,389.0,2334.0,545.36,West,Washington,Seattle,CUST-1005
+ORD-10266,2025-12-11,Noise-Cancel Headset,Electronics,3,134.1,402.3,110.77,East,New York,New York,CUST-1015
+ORD-10698,2025-11-09,Standing Desk 60in,Furniture,1,549.0,549.0,140.87,West,California,Los Angeles,CUST-1111
+ORD-10468,2024-10-23,27-inch QHD Monitor,Electronics,6,279.65,1677.9,247.96,West,California,San Francisco,CUST-1200
+ORD-10602,2025-02-08,Filing Cabinet 3-Drawer,Furniture,4,219.0,876.0,130.38,South,Texas,Austin,CUST-1163
+ORD-10338,2025-12-23,USB-C Docking Station,Electronics,3,170.05,510.15,158.22,West,California,San Francisco,CUST-1083
+ORD-10686,2025-07-15,Laptop Sleeve 14in,Accessories,6,32.3,193.8,83.1,East,New York,New York,CUST-1145
+ORD-10766,2024-04-26,ProBook 14 Laptop,Electronics,6,949.0,5694.0,1256.91,West,California,Los Angeles,CUST-1050
+ORD-10820,2025-11-04,Braided HDMI Cable 2m,Accessories,1,15.2,15.2,7.31,East,New York,New York,CUST-1052
+ORD-10499,2024-04-25,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.19,West,California,San Francisco,CUST-1113
+ORD-10111,2024-11-13,Portable SSD 1TB,Accessories,3,109.0,327.0,83.31,West,Washington,Seattle,CUST-1193
+ORD-10288,2025-12-18,USB-C Docking Station,Electronics,2,161.1,322.2,75.53,South,Florida,Miami,CUST-1059
+ORD-10067,2025-02-14,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,32.99,East,New York,New York,CUST-1207
+ORD-10701,2024-08-15,USB-C Docking Station,Electronics,1,152.15,152.15,41.47,West,California,San Francisco,CUST-1251
+ORD-10716,2024-11-20,Dual Monitor Arm,Furniture,1,129.0,129.0,40.55,East,New York,New York,CUST-1005
+ORD-10228,2024-01-03,Dual Monitor Arm,Furniture,1,129.0,129.0,40.07,South,Georgia,Atlanta,CUST-1077
+ORD-10328,2024-05-01,Laser Toner Cartridge,Office Supplies,3,75.05,225.15,83.65,East,New York,New York,CUST-1246
+ORD-10387,2025-07-30,Braided HDMI Cable 2m,Accessories,5,16.0,80.0,40.7,West,Washington,Seattle,CUST-1232
+ORD-10350,2025-08-11,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.5,Midwest,Ohio,Columbus,CUST-1066
+ORD-10727,2025-12-30,Noise-Cancel Headset,Electronics,1,134.1,134.1,35.12,West,California,San Francisco,CUST-1178
+ORD-10162,2025-03-28,Webcam Privacy Cover,Accessories,2,9.9,19.8,9.91,West,California,Los Angeles,CUST-1029
+ORD-10048,2025-11-16,Whiteboard Marker Set,Office Supplies,3,22.0,66.0,25.31,Midwest,Illinois,Chicago,CUST-1059
+ORD-10636,2025-03-05,Braided HDMI Cable 2m,Accessories,1,14.4,14.4,6.29,South,Texas,Austin,CUST-1017
+ORD-10003,2025-07-03,Wireless Mech Keyboard,Electronics,2,101.15,202.3,57.04,Midwest,Illinois,Chicago,CUST-1186
+ORD-10151,2025-11-28,Portable SSD 1TB,Accessories,2,109.0,218.0,55.01,East,Pennsylvania,Philadelphia,CUST-1153
+ORD-10157,2024-04-25,Filing Cabinet 3-Drawer,Furniture,3,219.0,657.0,104.42,South,Texas,Austin,CUST-1152
+ORD-10514,2025-12-11,Noise-Cancel Headset,Electronics,1,149.0,149.0,42.31,West,California,Los Angeles,CUST-1058
+ORD-10057,2024-07-17,Conference Side Table,Furniture,1,251.1,251.1,-33.87,West,Washington,Seattle,CUST-1024
+ORD-10707,2024-06-21,Ergonomic Mouse Pad,Accessories,5,19.0,95.0,42.37,South,Georgia,Atlanta,CUST-1069
+ORD-10197,2024-09-11,Portable SSD 1TB,Accessories,1,92.65,92.65,20.08,West,Washington,Seattle,CUST-1205
+ORD-10661,2024-06-05,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,13.69,West,California,San Francisco,CUST-1247
+ORD-10067,2025-09-15,Conference Side Table,Furniture,2,251.1,502.2,-56.43,South,Texas,Austin,CUST-1116
+ORD-10422,2025-10-09,Portable SSD 1TB,Accessories,1,109.0,109.0,33.61,South,Florida,Miami,CUST-1001
+ORD-10273,2025-10-17,Copy Paper Case (10 reams),Office Supplies,2,43.2,86.4,13.28,West,California,San Francisco,CUST-1153
+ORD-10014,2024-10-02,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.25,West,California,Los Angeles,CUST-1243
+ORD-10046,2025-03-07,ProBook 14 Laptop,Electronics,3,949.0,2847.0,711.73,West,California,San Francisco,CUST-1180
+ORD-10399,2024-10-21,USB-C Docking Station,Electronics,1,170.05,170.05,42.4,East,Pennsylvania,Philadelphia,CUST-1108
+ORD-10616,2024-02-15,Heavy-Duty Stapler,Office Supplies,2,22.1,44.2,13.83,West,California,Los Angeles,CUST-1160
+ORD-10557,2024-04-25,Wireless Mech Keyboard,Electronics,1,119.0,119.0,37.42,West,California,San Francisco,CUST-1087
+ORD-10641,2024-09-09,Laptop Sleeve 14in,Accessories,2,30.6,61.2,23.14,Midwest,Illinois,Chicago,CUST-1047
+ORD-10507,2024-01-03,Laptop Sleeve 14in,Accessories,1,28.9,28.9,12.25,West,California,Los Angeles,CUST-1214
+ORD-10066,2024-06-28,Filing Cabinet 3-Drawer,Furniture,1,197.1,197.1,17.71,East,Pennsylvania,Philadelphia,CUST-1252
+ORD-10495,2024-06-19,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.75,West,California,San Francisco,CUST-1079
+ORD-10735,2025-01-21,ProBook 14 Laptop,Electronics,3,806.65,2419.95,428.99,West,California,San Francisco,CUST-1068
+ORD-10483,2024-02-15,Ergonomic Mouse Pad,Accessories,1,17.1,17.1,7.29,East,New York,New York,CUST-1051
+ORD-10348,2025-08-10,Standing Desk 60in,Furniture,2,549.0,1098.0,218.27,Midwest,Illinois,Chicago,CUST-1124
+ORD-10542,2024-01-22,27-inch QHD Monitor,Electronics,3,279.65,838.95,127.25,West,California,San Francisco,CUST-1197
+ORD-10776,2024-11-26,Copy Paper Case (10 reams),Office Supplies,1,40.8,40.8,6.3,East,Massachusetts,Boston,CUST-1153
+ORD-10031,2025-08-13,Heavy-Duty Stapler,Office Supplies,1,23.4,23.4,7.72,West,California,San Francisco,CUST-1101
+ORD-10580,2024-01-11,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,29.6,West,California,San Francisco,CUST-1202
+ORD-10705,2024-10-19,ProBook 14 Laptop,Electronics,6,901.55,5409.3,1090.85,East,New York,New York,CUST-1070
+ORD-10314,2024-12-05,ErgoMesh Office Chair,Furniture,4,350.1,1400.4,252.96,West,California,San Francisco,CUST-1117
+ORD-10620,2024-08-06,Laser Toner Cartridge,Office Supplies,4,75.05,300.2,100.24,South,Texas,Austin,CUST-1095
+ORD-10343,2025-07-16,Webcam Privacy Cover,Accessories,2,11.0,22.0,11.62,South,Florida,Miami,CUST-1100
+ORD-10590,2025-05-01,Noise-Cancel Headset,Electronics,2,141.55,283.1,81.66,West,California,San Francisco,CUST-1230
+ORD-10423,2025-04-21,Standing Desk 60in,Furniture,4,521.55,2086.2,397.68,West,California,San Francisco,CUST-1171
+ORD-10470,2025-09-25,Noise-Cancel Headset,Electronics,1,126.65,126.65,23.62,South,Texas,Austin,CUST-1158
+ORD-10187,2025-01-19,Gel Pen Pack (24ct),Office Supplies,1,16.2,16.2,6.13,East,Pennsylvania,Philadelphia,CUST-1127
+ORD-10404,2025-03-12,Braided HDMI Cable 2m,Accessories,1,13.6,13.6,5.76,West,Washington,Seattle,CUST-1104
+ORD-10289,2024-10-24,Heavy-Duty Stapler,Office Supplies,3,26.0,78.0,30.27, east ,Pennsylvania,Philadelphia,CUST-1024
+ORD-10291,2025-10-26,27-inch QHD Monitor,Electronics,6,329.0,1974.0,411.18,East,Pennsylvania,Philadelphia,CUST-1248
+ORD-10778,2025-02-27,Wireless Mech Keyboard,Electronics,1,113.05,113.05,34.77,Midwest,Illinois,Chicago,CUST-1161
+ORD-10257,2024-01-27,Wireless Mech Keyboard,Electronics,2,119.0,238.0,77.27,East,Massachusetts,Boston,CUST-1204
+ORD-10550,2025-03-17,Conference Side Table,Furniture,3,279.0,837.0,-55.69,Midwest,Ohio,Columbus,CUST-1210
+ORD-10003,2025-08-26,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,282.68,South,Georgia,Atlanta,CUST-1111
+ORD-10316,2025-12-03,Whiteboard Marker Set,Office Supplies,2,18.7,37.4,11.41,West,California,San Francisco,CUST-1081
+ORD-10221,2024-03-15,Filing Cabinet 3-Drawer,Furniture,1,219.0,219.0,38.52,West,California,San Francisco,CUST-1204
+ORD-10715,2025-05-15,Noise-Cancel Headset,Electronics,1,141.55,141.55,37.89,South,Florida,Miami,CUST-1200
+ORD-10567,2024-09-28,ErgoMesh Office Chair,Furniture,1,389.0,389.0,108.83,Midwest,Illinois,Chicago,CUST-1133
+ORD-10669,2025-01-18,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.51,West,California,San Francisco,CUST-1109
+ORD-10745,2025-12-19,Laptop Sleeve 14in,Accessories,4,34.0,136.0,57.45,East,Massachusetts,Boston,CUST-1188
+ORD-10337,2025-02-27,ErgoMesh Office Chair,Furniture,2,350.1,700.2,149.63,East,New York,New York,CUST-1158
+ORD-10501,2024-03-26,Wireless Mech Keyboard,Electronics,6,113.05,678.3,198.78,East,New York,New York,CUST-1163
+ORD-10763,2025-01-24,Heavy-Duty Stapler,Office Supplies,6,26.0,156.0,50.59,South,Florida,Miami,CUST-1012
+ORD-10593,2025-12-29,ProBook 14 Laptop,Electronics,1,949.0,949.0,179.95,West,California,San Francisco,CUST-1228
+ORD-10155,2025-05-02,Conference Side Table,Furniture,1,237.15,237.15,-38.6,West,California,Los Angeles,CUST-1046
+ORD-10608,2024-01-24,Filing Cabinet 3-Drawer,Furniture,3,208.05,624.15,48.47,East,New York,New York,CUST-1219
+ORD-10185,2024-11-18,Noise-Cancel Headset,Electronics,3,126.65,379.95,94.29,West,California,Los Angeles,CUST-1040
+ORD-10836,2024-03-13,Wireless Mech Keyboard,Electronics,4,113.05,452.2,159.73,East,Massachusetts,Boston,CUST-1139
+ORD-10767,2024-07-11,ErgoMesh Office Chair,Furniture,2,389.0,778.0,192.82,East,New York,New York,CUST-1098
+ORD-10810,2024-11-09,ProBook 14 Laptop,Electronics,1,949.0,949.0,187.92,West,Washington,,CUST-1146
+ORD-10572,2025-09-18,Dual Monitor Arm,Furniture,3,116.1,348.3,82.38,South,Georgia,Atlanta,CUST-1162
+ORD-10405,2025-07-24,ErgoMesh Office Chair,Furniture,1,389.0,389.0,108.21,South,Texas,Austin,CUST-1164
+ORD-10691,2024-05-02,Ergonomic Mouse Pad,Accessories,1,17.1,17.1,7.54,West,California,San Francisco,CUST-1246
+ORD-10397,2024-12-29,Heavy-Duty Stapler,Office Supplies,2,26.0,52.0,17.43,West,California,San Francisco,CUST-1177
+ORD-10153,2025-08-10,Gel Pen Pack (24ct),Office Supplies,4,18.0,72.0,30.47,West,Washington,Seattle,CUST-1148
+ORD-10057,2025-07-20,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.84,Midwest,Illinois,Chicago,CUST-1241
+ORD-10602,2024-12-16,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,7.13,Midwest,Ohio,Columbus,CUST-1175
+ORD-10093,2024-02-22,Webcam Privacy Cover,Accessories,2,11.0,22.0,12.38,West,Washington,Seattle,CUST-1115
+ORD-10221,2025-11-05,Portable SSD 1TB,Accessories,2,92.65,185.3,35.92,West,California,Los Angeles,CUST-1028
+ORD-10601,2025-04-20,ErgoMesh Office Chair,Furniture,1,369.55,369.55,81.07,East,Pennsylvania,Philadelphia,CUST-1129
+ORD-10078,2024-02-04,Conference Side Table,Furniture,1,265.05,265.05,-28.74,West,California,San Francisco,
+ORD-10067,2024-07-27,Conference Side Table,Furniture,2,237.15,474.3,-61.05,West,California,San Francisco,CUST-1015
+ORD-10649,2024-11-26,Standing Desk 60in,Furniture,5,521.55,2607.75,606.6,West,California,Los Angeles,CUST-1062
+ORD-10337,2025-10-29,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,16.93,West,California,Los Angeles,CUST-1204
+ORD-10524,2025-09-09,Noise-Cancel Headset,Electronics,3,149.0,447.0,116.12,East,New York,New York,CUST-1251
+ORD-10829,2025-01-18,Laser Toner Cartridge,Office Supplies,1,75.05,75.05,26.1,Midwest,Illinois,Chicago,CUST-1103
+ORD-10685,2025-12-22,Laser Toner Cartridge,Office Supplies,1,67.15,67.15,19.43,West,California,San Francisco,CUST-1116
+ORD-10748,2025-04-24,Gel Pen Pack (24ct),Office Supplies,4,18.0,72.0,29.11,East,Pennsylvania,Philadelphia,CUST-1191
+ORD-10396,2024-05-13,Gel Pen Pack (24ct),Office Supplies,3,18.0,54.0,24.02,West,California,Los Angeles,CUST-1127
+ORD-10238,2024-10-22,Whiteboard Marker Set,Office Supplies,4,22.0,88.0,38.93,West,California,Los Angeles,CUST-1170
+ORD-10561,2024-10-19,Braided HDMI Cable 2m,Accessories,6,15.2,91.2,42.4,South,Texas,Austin,CUST-1131
+ORD-10490,2024-10-22,Noise-Cancel Headset,Electronics,2,149.0,298.0,86.91,West,California,Los Angeles,CUST-1012
+ORD-10178,2024-03-17,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,5.99,South,Texas,Austin,CUST-1078
+ORD-10139,2025-04-22,Noise-Cancel Headset,Electronics,1,149.0,149.0,48.52,East,New York,New York,CUST-1215
+ORD-10166,2024-11-01,Heavy-Duty Stapler,Office Supplies,2,26.0,52.0,17.67,South,Texas,Austin,CUST-1178
+ORD-10420,2024-04-21,Ergonomic Mouse Pad,Accessories,6,18.05,108.3,51.49,Midwest,Ohio,Columbus,CUST-1148
+ORD-10289,2024-04-01,Noise-Cancel Headset,Electronics,5,134.1,670.5,141.48,East,Pennsylvania,Philadelphia,CUST-1052
+ORD-10383,2024-05-12,USB-C Docking Station,Electronics,2,179.0,358.0,97.57,West,California,San Francisco,CUST-1199
+ORD-10364,2025-05-08,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,7.7,South,Florida,Miami,CUST-1156
+ORD-10700,2024-03-26,Noise-Cancel Headset,Electronics,2,149.0,298.0,89.51,Midwest,Illinois,Chicago,CUST-1138
+ORD-10083,2025-03-31,Copy Paper Case (10 reams),Office Supplies,2,40.8,81.6,9.07,West,California,San Francisco,CUST-1204
+ORD-10169,2024-02-27,Dual Monitor Arm,Furniture,4,109.65,438.6,113.42,Midwest,Ohio,Columbus,CUST-1165
+ORD-10772,2024-02-03,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,16.97,West,California,Los Angeles,CUST-1241
+ORD-10432,2024-04-10,Noise-Cancel Headset,Electronics,1,149.0,149.0,42.73,East,Pennsylvania,Philadelphia,CUST-1060
+ORD-10206,2025-03-04,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,6.53,East,Massachusetts,Boston,CUST-1089
+ORD-10344,2025-02-17,Heavy-Duty Stapler,Office Supplies,2,23.4,46.8,13.14,West,California,Los Angeles,CUST-1151
+ORD-10140,2024-06-12,Standing Desk 60in,Furniture,3,521.55,1564.65,371.1,South,Texas,Austin,CUST-1240
+ORD-10149,2025-12-18,Laser Toner Cartridge,Office Supplies,2,75.05,150.1,55.95,West,California,San Francisco,CUST-1211
+ORD-10271,2025-11-29,ErgoMesh Office Chair,Furniture,2,389.0,778.0,185.09,Midwest,Illinois,Chicago,CUST-1157
+ORD-10375,2025-10-15,27-inch QHD Monitor,Electronics,4,329.0,1316.0,365.67,West,Washington,Seattle,CUST-1121
+ORD-10462,2024-03-16,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,7.57,West,California,San Francisco,CUST-1136
+ORD-10145,2024-04-09,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,63.26,South,Florida,Miami,CUST-1102
+ORD-10092,2025-04-30,Wireless Mech Keyboard,Electronics,2,101.15,202.3,58.99,South,Florida,Miami,CUST-1067
+ORD-10833,2025-08-05,Conference Side Table,Furniture,1,265.05,265.05,-27.58,South,Texas,Austin,CUST-1170
+ORD-10201,2024-12-17,ErgoMesh Office Chair,Furniture,5,330.65,1653.25,284.38,East,Pennsylvania,Philadelphia,CUST-1090
+ORD-10261,2024-07-16,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,5.84,East,New York,New York,CUST-1133
+ORD-10109,2024-03-27,Dual Monitor Arm,Furniture,3,122.55,367.65,110.08,West,California,San Francisco,CUST-1082
+ORD-10566,2024-02-16,Conference Side Table,Furniture,1,237.15,237.15,-31.09,South,Georgia,Atlanta,CUST-1231
+ORD-10107,2025-03-28,Webcam Privacy Cover,Accessories,1,9.9,9.9,4.66,South,Florida,Miami,CUST-1237
+ORD-10211,2024-03-01,Portable SSD 1TB,Accessories,2,109.0,218.0,67.21,East,New York,New York,CUST-1150
+ORD-10632,2024-11-02,Gel Pen Pack (24ct),Office Supplies,5,16.2,81.0,33.67,West,Washington,Seattle,CUST-1007
+ORD-10082,2024-06-07,Portable SSD 1TB,Accessories,2,109.0,218.0,50.71,South,Florida,Miami,
+ORD-10037,2024-03-15,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.42,South,Georgia,Atlanta,CUST-1205
+ORD-10449,2024-08-19,Webcam Privacy Cover,Accessories,2,9.35,18.7,8.63,East,Massachusetts,Boston,CUST-1257
+ORD-10112,2024-12-02,Ergonomic Mouse Pad,Accessories,1,16.15,16.15,6.56,East,Pennsylvania,Philadelphia,CUST-1186
+ORD-10142,2024-10-15,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.58,South,Georgia,Atlanta,CUST-1221
+ORD-10175,2025-08-21,Noise-Cancel Headset,Electronics,1,149.0,149.0,41.78, east ,New York,New York,CUST-1126
+ORD-10772,2024-12-25,Heavy-Duty Stapler,Office Supplies,5,22.1,110.5,34.12,Midwest,Illinois,Chicago,CUST-1203
+ORD-10354,2025-05-26,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,19.11,South,Georgia,Atlanta,CUST-1154
+ORD-10586,2025-08-09,Ergonomic Mouse Pad,Accessories,3,19.0,57.0,26.57,South,Texas,Austin,CUST-1099
+ORD-10041,2024-12-10,Dual Monitor Arm,Furniture,1,129.0,129.0,43.48,East,New York,New York,CUST-1121
+ORD-10658,2024-07-21,Dual Monitor Arm,Furniture,1,116.1,116.1,31.45,West,California,San Francisco,CUST-1104
+ORD-10674,2024-09-11,Laptop Sleeve 14in,Accessories,2,28.9,57.8,21.24,East,Massachusetts,Boston,CUST-1165
+ORD-10725,2024-10-09,USB-C Docking Station,Electronics,1,152.15,152.15,38.14,West,Washington,Seattle,CUST-1022
+ORD-10482,2024-09-09,Dual Monitor Arm,Furniture,5,116.1,580.5,180.36,East,New York,New York,CUST-1003
+ORD-10009,2024-10-12,Portable SSD 1TB,Accessories,6,98.1,588.6,120.73,West,Washington,Seattle,CUST-1006
+ORD-10820,2025-11-28,USB-C Docking Station,Electronics,2,152.15,304.3,62.15,East,Pennsylvania,Philadelphia,CUST-1073
+ORD-10193,2024-12-06,Laser Toner Cartridge,Office Supplies,2,75.05,150.1,57.45,West,Washington,Seattle,CUST-1070
+ORD-10159,2024-11-05,Filing Cabinet 3-Drawer,Furniture,3,186.15,558.45,28.71,East,Massachusetts,Boston,CUST-1061
+ORD-10548,2025-12-04,Conference Side Table,Furniture,1,265.05,265.05,-24.67,West,Washington,Seattle,CUST-1202
+ORD-10356,2024-12-08,Braided HDMI Cable 2m,Accessories,5,16.0,80.0,40.6,West,Washington,Seattle,CUST-1211
+ORD-10119,2025-10-27,27-inch QHD Monitor,Electronics,1,312.55,312.55,72.88,West,California,San Francisco,CUST-1072
+ORD-10317,2024-01-12,ProBook 14 Laptop,Electronics,2,901.55,1803.1,343.44,West,California,San Francisco,CUST-1044
+ORD-10225,2025-11-04,Noise-Cancel Headset,Electronics,3,149.0,447.0,129.5,West,California,San Francisco,CUST-1178
+ORD-10340,2025-10-13,Noise-Cancel Headset,Electronics,2,134.1,268.2,64.32,West,California,San Francisco,CUST-1033
+ORD-10700,2024-10-19,Dual Monitor Arm,Furniture,1,129.0,129.0,41.6,Midwest,Illinois,Chicago,CUST-1209
+ORD-10750,2024-04-19,Conference Side Table,Furniture,1,279.0,279.0,-13.65,East,Massachusetts,Boston,CUST-1017
+ORD-10370,2024-01-20,ProBook 14 Laptop,Electronics,1,949.0,949.0,182.75,Midwest,Illinois,Chicago,CUST-1065
+ORD-10672,2024-09-29,Webcam Privacy Cover,Accessories,3,11.0,33.0,17.09,West,California,San Francisco,CUST-1004
+ORD-10275,2025-06-13,Portable SSD 1TB,Accessories,2,109.0,218.0,62.01,South,Georgia,Atlanta,CUST-1014
+ORD-10038,2025-11-02,USB-C Docking Station,Electronics,3,179.0,537.0,152.55,South,Georgia,Atlanta,CUST-1238
+ORD-10062,2024-06-09,ErgoMesh Office Chair,Furniture,1,369.55,369.55,93.37,East,New York,New York,CUST-1241
+ORD-10224,2025-03-23,Wireless Mech Keyboard,Electronics,5,119.0,595.0,200.08,West,California,San Francisco,CUST-1029
+ORD-10205,2025-09-17,Copy Paper Case (10 reams),Office Supplies,4,43.2,172.8,20.53,West,California,San Francisco,CUST-1153
+ORD-10686,2024-02-23,Gel Pen Pack (24ct),Office Supplies,1,15.3,15.3,6.2,South,Florida,Miami,CUST-1082
+ORD-10809,2024-10-22,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.59,West,California,Los Angeles,CUST-1064
+ORD-10545,2025-09-08,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,63.35,East,New York,New York,CUST-1095
+ORD-10008,2025-10-14,Noise-Cancel Headset,Electronics,2,149.0,298.0,92.52,Midwest,Ohio,Columbus,CUST-1057
+ORD-10156,2024-11-07,Conference Side Table,Furniture,4,279.0,1116.0,-84.96,West,California,Los Angeles,CUST-1055
+ORD-10274,2025-05-08,Laser Toner Cartridge,Office Supplies,4,79.0,316.0,124.03,Midwest,Ohio,Columbus,CUST-1153
+ORD-10798,2025-04-08,Standing Desk 60in,Furniture,1,521.55,521.55,89.0,South,Texas,Austin,CUST-1158
+ORD-10611,2025-08-29,Dual Monitor Arm,Furniture,1,129.0,129.0,46.01,South,Florida,Miami,CUST-1028
+ORD-10832,2025-11-29,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,18.45,Midwest,Illinois,Chicago,CUST-1243
+ORD-10190,2024-04-01,Portable SSD 1TB,Accessories,3,103.55,310.65,64.77,West,California,San Francisco,CUST-1212
+ORD-10027,2024-09-11,USB-C Docking Station,Electronics,2,179.0,358.0,121.25,South,Texas,Austin,
+ORD-10445,2025-10-13,Noise-Cancel Headset,Electronics,2,149.0,298.0,83.8,South,Texas,Austin,CUST-1229
+ORD-10796,2024-09-05,Standing Desk 60in,Furniture,3,549.0,1647.0,424.5,South,Texas,Austin,CUST-1031
+ORD-10575,2024-12-31,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.87,West,California,San Francisco,CUST-1059
+ORD-10103,2024-04-18,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.49,East,Massachusetts,Boston,CUST-1114
+ORD-10323,2025-07-10,Noise-Cancel Headset,Electronics,2,149.0,298.0,95.75,East,Pennsylvania,Philadelphia,CUST-1149
+ORD-10277,2025-11-04,USB-C Docking Station,Electronics,2,152.15,304.3,67.92,West,California,Los Angeles,CUST-1094
+ORD-10407,2024-05-20,Heavy-Duty Stapler,Office Supplies,3,26.0,78.0,30.73,West,California,Los Angeles,CUST-1212
+ORD-10054,2024-08-05,Filing Cabinet 3-Drawer,Furniture,4,186.15,744.6,76.63,West,California,Los Angeles,CUST-1006
+ORD-10152,2024-10-31,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.8,South,Texas,Austin,CUST-1141
+ORD-10244,2024-10-14,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,16.24,Midwest,Ohio,Columbus,CUST-1082
+ORD-10143,2024-09-27,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.39,South,Texas,Austin,CUST-1100
+ORD-10531,2024-12-31,Dual Monitor Arm,Furniture,1,109.65,109.65,26.04,West,California,San Francisco,CUST-1044
+ORD-10804,2025-06-21,USB-C Docking Station,Electronics,1,152.15,152.15,34.9,South,Texas,Austin,CUST-1252
+ORD-10050,2025-03-14,Laser Toner Cartridge,Office Supplies,1,75.05,75.05,28.77,West,California,San Francisco,CUST-1055
+ORD-10674,2024-12-17,Gel Pen Pack (24ct),Office Supplies,2,18.0,36.0,17.21,Midwest,Illinois,Chicago,CUST-1170
+ORD-10104,2024-06-21,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,17.79,East,Massachusetts,Boston,CUST-1076
+ORD-10012,2025-07-06,Gel Pen Pack (24ct),Office Supplies,6,15.3,91.8,33.27,South,Texas,Austin,CUST-1232
+ORD-10093,2025-08-23,Heavy-Duty Stapler,Office Supplies,2,22.1,44.2,14.49,East,Pennsylvania,Philadelphia,CUST-1217
+ORD-10654,2024-05-07,Dual Monitor Arm,Furniture,2,129.0,258.0,75.08,South,Texas,Austin,CUST-1256
+ORD-10289,2025-10-21,Conference Side Table,Furniture,1,279.0,279.0,-25.67,Midwest,Ohio,Columbus,CUST-1090
+ORD-10234,2024-09-24,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,28.34,West,Washington,Seattle,CUST-1104
+ORD-10721,2024-08-24,27-inch QHD Monitor,Electronics,2,279.65,559.3,76.42,East,New York,New York,CUST-1057
+ORD-10010,2024-04-27,Laser Toner Cartridge,Office Supplies,1,75.05,75.05,24.78,West,California,Los Angeles,CUST-1002
+ORD-10116,2024-11-12,Standing Desk 60in,Furniture,2,494.1,988.2,211.23,South,Georgia,Atlanta,CUST-1237
+ORD-10758,2024-10-13,Wireless Mech Keyboard,Electronics,1,113.05,113.05,33.7,West,Washington,Seattle,CUST-1243
+ORD-10477,2024-06-12,Copy Paper Case (10 reams),Office Supplies,1,45.6,45.6,6.73,West,California,San Francisco,CUST-1233
+ORD-10388,2025-02-10,Conference Side Table,Furniture,2,251.1,502.2,-67.39,West,California,San Francisco,CUST-1155
+ORD-10637,2025-02-04,Laptop Sleeve 14in,Accessories,1,30.6,30.6,13.83,West,Washington,Seattle,CUST-1156
+ORD-10382,2025-09-26,Wireless Mech Keyboard,Electronics,3,107.1,321.3,102.98,West,California,Los Angeles,CUST-1098
+ORD-10651,2024-04-14,Webcam Privacy Cover,Accessories,1,11.0,11.0,6.14,Midwest,Illinois,Chicago,CUST-1199
+ORD-10077,2025-05-23,Dual Monitor Arm,Furniture,2,129.0,258.0,76.76,South,Texas,Austin,CUST-1098
+ORD-10389,2024-08-15,Filing Cabinet 3-Drawer,Furniture,5,197.1,985.5,98.06,West,California,Los Angeles,CUST-1080
+ORD-10463,2024-03-12,Portable SSD 1TB,Accessories,2,92.65,185.3,37.41,Midwest,Illinois,Chicago,CUST-1074
+ORD-10010,2024-09-26,USB-C Docking Station,Electronics,4,179.0,716.0,241.53,East,New York,New York,CUST-1260
+ORD-10751,2024-03-28,Laptop Sleeve 14in,Accessories,1,34.0,34.0,14.53,East,New York,New York,CUST-1159
+ORD-10408,2025-11-18,Wireless Mech Keyboard,Electronics,1,113.05,113.05,39.21,South,Texas,Austin,CUST-1251
+ORD-10308,2025-12-02,ProBook 14 Laptop,Electronics,3,949.0,2847.0,625.33,East,New York,New York,CUST-1227
+ORD-10247,2025-09-08,ProBook 14 Laptop,Electronics,1,854.1,854.1,120.53,East,New York,New York,CUST-1067
+ORD-10279,2024-07-18,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,13.06,South,Georgia,Atlanta,CUST-1078
+ORD-10121,2024-12-31,USB-C Docking Station,Electronics,3,152.15,456.45,120.06,West,Washington,Seattle,CUST-1069
+ORD-10710,2024-11-07,Copy Paper Case (10 reams),Office Supplies,5,48.0,240.0,43.72,West,California,San Francisco,CUST-1005
+ORD-10172,2025-02-22,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,16.13,West,Washington,Seattle,CUST-1074
+ORD-10295,2025-07-17,Dual Monitor Arm,Furniture,1,122.55,122.55,39.41,West,Washington,Seattle,CUST-1230
+ORD-10474,2025-05-13,Wireless Mech Keyboard,Electronics,3,107.1,321.3,104.73,West,California,San Francisco,CUST-1214
+ORD-10607,2025-05-20,Webcam Privacy Cover,Accessories,3,9.9,29.7,15.15,West,California,Los Angeles,CUST-1034
+ORD-10609,2025-10-27,Heavy-Duty Stapler,Office Supplies,4,24.7,98.8,31.56,Midwest,Illinois,Chicago,CUST-1239
+ORD-10800,2025-03-08,ErgoMesh Office Chair,Furniture,2,350.1,700.2,156.56,West,California,Los Angeles,CUST-1222
+ORD-10723,2025-04-28,Heavy-Duty Stapler,Office Supplies,1,24.7,24.7,8.07,East,Massachusetts,Boston,CUST-1156
+ORD-10812,2024-04-10,ErgoMesh Office Chair,Furniture,2,330.65,661.3,147.19,East,Massachusetts,Boston,CUST-1072
+ORD-10702,2024-12-23,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.83,South,Georgia,Atlanta,CUST-1088
+ORD-10248,2025-12-08,USB-C Docking Station,Electronics,1,179.0,179.0,50.28,West,Washington,Seattle,CUST-1081
+ORD-10070,2025-07-10,Standing Desk 60in,Furniture,6,549.0,3294.0,743.6,Midwest,Illinois,Chicago,CUST-1120
+ORD-10541,2024-08-11,Filing Cabinet 3-Drawer,Furniture,2,219.0,438.0,74.04,West,California,San Francisco,CUST-1029
+ORD-10016,2025-10-23,Laser Toner Cartridge,Office Supplies,4,79.0,316.0,113.73,West,Washington,Seattle,CUST-1098
+ORD-10003,2024-12-10,Copy Paper Case (10 reams),Office Supplies,4,43.2,172.8,21.8,West,Washington,Seattle,CUST-1023
+ORD-10097,2025-09-24,Whiteboard Marker Set,Office Supplies,3,20.9,62.7,24.83,West,California,San Francisco,CUST-1213
+ORD-10246,2024-06-26,Copy Paper Case (10 reams),Office Supplies,5,48.0,240.0,49.51,East,Massachusetts,Boston,CUST-1181
+ORD-10485,2025-04-19,Copy Paper Case (10 reams),Office Supplies,3,40.8,122.4,16.3,West,Washington,Seattle,CUST-1037
+ORD-10503,2024-10-22,Heavy-Duty Stapler,Office Supplies,3,24.7,74.1,22.87,South,Texas,Austin,CUST-1045
+ORD-10574,2025-11-03,Gel Pen Pack (24ct),Office Supplies,6,15.3,91.8,35.32,South,Georgia,Atlanta,CUST-1185
+ORD-10165,2025-01-26,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,12.53,Midwest,Illinois,Chicago,CUST-1069
+ORD-10613,2025-11-24,Gel Pen Pack (24ct),Office Supplies,2,16.2,32.4,13.45,West,California,San Francisco,CUST-1120
+ORD-10330,2024-10-10,ErgoMesh Office Chair,Furniture,2,369.55,739.1,181.41,West,California,Los Angeles,CUST-1010
+ORD-10229,2024-02-06,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,9.19,South,Texas,Austin,CUST-1164
+ORD-10558,2024-03-19,USB-C Docking Station,Electronics,4,179.0,716.0,209.6,East,New York,New York,CUST-1063
+ORD-10252,2025-03-05,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,13.19,East,New York,New York,CUST-1246
+ORD-10428,2024-01-20,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,8.28,East,Pennsylvania,Philadelphia,CUST-1016
+ORD-10360,2024-12-17,Conference Side Table,Furniture,3,251.1,753.3,-70.38,West,California,Los Angeles,CUST-1139
+ORD-10775,2024-04-05,Webcam Privacy Cover,Accessories,1,9.9,9.9,5.16,West,California,San Francisco,CUST-1041
+ORD-10044,2025-07-13,Filing Cabinet 3-Drawer,Furniture,2,219.0,438.0,57.43,East,New York,New York,CUST-1208
+ORD-10662,2024-10-19,Ergonomic Mouse Pad,Accessories,3,19.0,57.0,27.32,West,California,San Francisco,CUST-1213
+ORD-10298,2025-10-12,Whiteboard Marker Set,Office Supplies,1,19.8,19.8,7.39,South,Florida,Miami,CUST-1187
+ORD-10421,2024-11-20,Portable SSD 1TB,Accessories,2,109.0,218.0,60.85,East,Massachusetts,Boston,CUST-1255
+ORD-10325,2025-01-04,27-inch QHD Monitor,Electronics,1,279.65,279.65,44.3,Midwest,Illinois,Chicago,CUST-1141
+ORD-10291,2025-11-25,Copy Paper Case (10 reams),Office Supplies,2,40.8,81.6,12.48,East,Massachusetts,Boston,CUST-1067
+ORD-10001,2025-10-16,Dual Monitor Arm,Furniture,1,109.65,109.65,24.2,South,Texas,Austin,CUST-1045
+ORD-10466,2025-02-04,Laptop Sleeve 14in,Accessories,2,32.3,64.6,30.04,East,New York,New York,CUST-1036
+ORD-10196,2025-07-01,Heavy-Duty Stapler,Office Supplies,2,26.0,52.0,19.56,Midwest,Illinois,Chicago,CUST-1044
+ORD-10527,2025-07-24,ErgoMesh Office Chair,Furniture,2,389.0,778.0,190.61,South,Texas,Austin,CUST-1200
+ORD-10743,2025-03-07,Dual Monitor Arm,Furniture,3,129.0,387.0,119.56,South,Texas,Austin,CUST-1105
+ORD-10554,2024-09-27,ErgoMesh Office Chair,Furniture,1,369.55,369.55,95.56,East,New York,New York,CUST-1078
+ORD-10783,2025-04-01,Laser Toner Cartridge,Office Supplies,3,71.1,213.3,69.46,South,Texas,Austin,CUST-1103
+ORD-10473,2025-03-25,Noise-Cancel Headset,Electronics,1,126.65,126.65,29.32,East,Massachusetts,Boston,CUST-1081
+ORD-10202,2024-12-04,Dual Monitor Arm,Furniture,4,109.65,438.6,99.67,Midwest,Illinois,Chicago,CUST-1222
+ORD-10667,2025-11-05,Heavy-Duty Stapler,Office Supplies,3,22.1,66.3,21.35,East,Massachusetts,Boston,CUST-1056
+ORD-10022,2024-08-06,Copy Paper Case (10 reams),Office Supplies,4,48.0,192.0,34.48,West,California,San Francisco,CUST-1081
+ORD-10548,2025-08-07,Braided HDMI Cable 2m,Accessories,3,13.6,40.8,17.58, midwest ,Illinois,Chicago,CUST-1046
+ORD-10781,2025-12-09,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.23,West,California,Los Angeles,CUST-1151
+ORD-10494,2024-09-23,Conference Side Table,Furniture,3,279.0,837.0,-73.77,West,Washington,Seattle,CUST-1146
+ORD-10440,2025-02-05,Laser Toner Cartridge,Office Supplies,3,79.0,237.0,89.17,Midwest,Illinois,Chicago,CUST-1016
+ORD-10096,2025-04-09,Laser Toner Cartridge,Office Supplies,3,71.1,213.3,73.1,West,Washington,Seattle,CUST-1027
+ORD-10297,2025-07-16,Portable SSD 1TB,Accessories,6,92.65,555.9,103.88,West,California,San Francisco,CUST-1106
+ORD-10519,2024-10-15,ProBook 14 Laptop,Electronics,6,949.0,5694.0,1388.99,South,Texas,Austin,CUST-1259
+ORD-10770,2025-12-19,USB-C Docking Station,Electronics,6,179.0,1074.0,297.68,Midwest,Illinois,Chicago,CUST-1009
+ORD-10526,2024-07-25,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.59, east ,New York,New York,CUST-1010
+ORD-10004,2025-12-22,Conference Side Table,Furniture,6,279.0,1674.0,-51.36,East,Pennsylvania,Philadelphia,CUST-1195
+ORD-10559,2025-11-27,Wireless Mech Keyboard,Electronics,2,101.15,202.3,57.71,West,California,San Francisco,CUST-1233
+ORD-10617,2025-11-08,Conference Side Table,Furniture,2,279.0,558.0,-32.69,East,Massachusetts,Boston,CUST-1075
+ORD-10314,2025-02-21,Heavy-Duty Stapler,Office Supplies,1,24.7,24.7,8.68,East,Massachusetts,Boston,CUST-1004
+ORD-10186,2025-07-31,Gel Pen Pack (24ct),Office Supplies,3,16.2,48.6,18.54,South,Florida,Miami,CUST-1072
+ORD-10763,2025-12-01,ErgoMesh Office Chair,Furniture,1,389.0,389.0,94.1,West,California,Los Angeles,CUST-1042
+ORD-10329,2024-06-14,Dual Monitor Arm,Furniture,1,116.1,116.1,32.79,East,New York,New York,CUST-1069
+ORD-10313,2025-09-25,ProBook 14 Laptop,Electronics,1,949.0,949.0,195.17,Midwest,Ohio,Columbus,CUST-1125
+ORD-10515,2025-05-10,USB-C Docking Station,Electronics,1,152.15,152.15,37.06,West,California,San Francisco,CUST-1031
+ORD-10694,2025-08-21,USB-C Docking Station,Electronics,3,179.0,537.0,186.48,South,Florida,Miami,CUST-1061
+ORD-10164,2024-01-04,Copy Paper Case (10 reams),Office Supplies,3,43.2,129.6,23.92,West,California,San Francisco,CUST-1036
+ORD-10543,2025-12-18,USB-C Docking Station,Electronics,2,179.0,358.0,121.22,South,Florida,Miami,CUST-1199
+ORD-10674,2024-01-04,Noise-Cancel Headset,Electronics,1,149.0,149.0,47.61,East,Pennsylvania,Philadelphia,CUST-1144
+ORD-10355,2025-08-04,ErgoMesh Office Chair,Furniture,1,389.0,389.0,100.41,West,California,San Francisco,CUST-1050
+ORD-10403,2025-11-06,Portable SSD 1TB,Accessories,4,92.65,370.6,66.97,East,New York,New York,CUST-1124
+ORD-10265,2025-05-18,Dual Monitor Arm,Furniture,1,109.65,109.65,27.19,Midwest,Ohio,Columbus,CUST-1165
+ORD-10292,2025-05-14,27-inch QHD Monitor,Electronics,1,279.65,279.65,44.08,East,New York,New York,
+ORD-10363,2024-09-10,Noise-Cancel Headset,Electronics,1,149.0,149.0,37.59,East,New York,New York,CUST-1183
+ORD-10795,2025-11-08,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.36,West,California,Los Angeles,CUST-1043
+ORD-10218,2024-11-02,Noise-Cancel Headset,Electronics,3,126.65,379.95,73.68,South,Texas,Austin,CUST-1005
+ORD-10704,2025-05-29,Ergonomic Mouse Pad,Accessories,5,19.0,95.0,44.12,Midwest,Illinois,Chicago,CUST-1045
+ORD-10222,2025-10-05,Heavy-Duty Stapler,Office Supplies,3,26.0,78.0,28.96,South,Texas,Austin,CUST-1079
+ORD-10584,2024-09-22,27-inch QHD Monitor,Electronics,3,329.0,987.0,232.83,West,Washington,Seattle,CUST-1003
+ORD-10396,2024-03-25,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,16.38,South,Texas,Austin,CUST-1223
+ORD-10002,2024-02-02,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,14.05,West,California,Los Angeles,CUST-1215
+ORD-10260,2025-12-04,Dual Monitor Arm,Furniture,2,129.0,258.0,80.39,East,New York,New York,CUST-1018
+ORD-10699,2024-10-11,Wireless Mech Keyboard,Electronics,2,119.0,238.0,78.67,East,Massachusetts,Boston,CUST-1084
+ORD-10437,2024-02-21,27-inch QHD Monitor,Electronics,1,329.0,329.0,68.07,East,New York,New York,CUST-1201
+ORD-10285,2024-11-23,27-inch QHD Monitor,Electronics,2,279.65,559.3,85.55,South,Texas,Austin,CUST-1025
+ORD-10482,2025-12-20,Standing Desk 60in,Furniture,2,521.55,1043.1,187.58,East,New York,New York,CUST-1220
+ORD-10581,2025-11-28,Laser Toner Cartridge,Office Supplies,5,79.0,395.0,160.43,South,Georgia,Atlanta,CUST-1076
+ORD-10468,2025-10-07,Whiteboard Marker Set,Office Supplies,3,22.0,66.0,24.61,East,New York,New York,CUST-1013
+ORD-10526,2024-11-30,USB-C Docking Station,Electronics,3,152.15,456.45,119.88,East,Massachusetts,Boston,CUST-1253
+ORD-10808,2024-01-09,Whiteboard Marker Set,Office Supplies,3,19.8,59.4,23.9,East,Pennsylvania,Philadelphia,CUST-1084
+ORD-10671,2024-03-28,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,29.88,West,California,Los Angeles,CUST-1052
+ORD-10363,2024-11-29,Braided HDMI Cable 2m,Accessories,5,14.4,72.0,33.88,East,New York,New York,CUST-1091
+ORD-10055,2024-07-14,Laptop Sleeve 14in,Accessories,2,34.0,68.0,32.32,South,Texas,Austin,CUST-1252
+ORD-10320,2025-03-14,Dual Monitor Arm,Furniture,3,109.65,328.95,81.38,West,California,Los Angeles,CUST-1185
+ORD-10003,2024-12-10,Copy Paper Case (10 reams),Office Supplies,4,43.2,172.8,21.8,West,Washington,Seattle,CUST-1023
+ORD-10161,2024-08-14,Noise-Cancel Headset,Electronics,2,134.1,268.2,63.0,West,California,San Francisco,CUST-1242
+ORD-10384,2024-08-01,Wireless Mech Keyboard,Electronics,2,101.15,202.3,48.02,Midwest,Illinois,Chicago,CUST-1213
+ORD-10782,2024-04-15,Conference Side Table,Furniture,1,279.0,279.0,-6.61,South,Texas,Austin,CUST-1250
+ORD-10150,2025-05-04,ErgoMesh Office Chair,Furniture,2,350.1,700.2,141.71,West,California,Los Angeles,CUST-1182
+ORD-10099,2025-10-08,Standing Desk 60in,Furniture,3,549.0,1647.0,334.6,West,California,Los Angeles,CUST-1062
+ORD-10681,2024-11-16,27-inch QHD Monitor,Electronics,2,329.0,658.0,176.19,West,California,San Francisco,CUST-1217
+ORD-10368,2025-09-19,Conference Side Table,Furniture,3,251.1,753.3,-60.49,East,Pennsylvania,Philadelphia,CUST-1212
+ORD-10141,2024-11-11,Gel Pen Pack (24ct),Office Supplies,2,18.0,36.0,15.02,West,California,San Francisco,CUST-1181
+ORD-10359,2024-05-28,Heavy-Duty Stapler,Office Supplies,3,23.4,70.2,21.58,Midwest,Illinois,Chicago,CUST-1037
+ORD-10613,2025-11-06,Whiteboard Marker Set,Office Supplies,4,19.8,79.2,29.66,East,New York,New York,CUST-1174
+ORD-10578,2024-05-21,Heavy-Duty Stapler,Office Supplies,3,26.0,78.0,26.49,West,California,Los Angeles,CUST-1243
+ORD-10199,2024-03-28,Noise-Cancel Headset,Electronics,2,149.0,298.0,85.36,Midwest,Illinois,Chicago,CUST-1106
+ORD-10148,2025-08-20,Portable SSD 1TB,Accessories,3,103.55,310.65,68.13,East,New York,New York,CUST-1125
+ORD-10164,2025-04-28,Noise-Cancel Headset,Electronics,3,126.65,379.95,88.97,West,Washington,Seattle,CUST-1216
+ORD-10282,2025-01-17,Ergonomic Mouse Pad,Accessories,1,16.15,16.15,6.02,South,Texas,Austin,CUST-1128
+ORD-10440,2024-11-13,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,16.79,South,Texas,Austin,CUST-1133
+ORD-10480,2025-04-13,Filing Cabinet 3-Drawer,Furniture,1,219.0,219.0,22.46,East,Massachusetts,Boston,CUST-1144
+ORD-10801,2024-02-21,27-inch QHD Monitor,Electronics,5,296.1,1480.5,261.0,West,California,Los Angeles,CUST-1034
+ORD-10007,2024-02-27,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,56.39,West,California,San Francisco,CUST-1162
+ORD-10027,2024-08-30,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,7.21,South,Florida,Miami,CUST-1211
+ORD-10789,2024-11-23,Laptop Sleeve 14in,Accessories,2,34.0,68.0,30.85,West,California,San Francisco,CUST-1064
+ORD-10144,2024-10-22,Braided HDMI Cable 2m,Accessories,1,14.4,14.4,7.05,East,New York,New York,CUST-1061
+ORD-10235,2024-07-31,USB-C Docking Station,Electronics,1,152.15,152.15,34.51,East,New York,New York,CUST-1021
+ORD-10720,2024-10-07,Portable SSD 1TB,Accessories,1,109.0,109.0,28.39,East,New York,New York,CUST-1157
+ORD-10077,2025-11-12,USB-C Docking Station,Electronics,1,161.1,161.1,40.87,South,Florida,Miami,CUST-1152
+ORD-10774,2025-11-08,Gel Pen Pack (24ct),Office Supplies,4,16.2,64.8,25.23,West,California,Los Angeles,CUST-1200
+ORD-10805,2025-02-24,Laptop Sleeve 14in,Accessories,1,30.6,30.6,13.29,West,California,San Francisco,CUST-1221
+ORD-10618,2024-12-15,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,19.28,East,New York,New York,CUST-1172
+ORD-10557,2024-10-06,Standing Desk 60in,Furniture,2,549.0,1098.0,243.85,East,Pennsylvania,Philadelphia,CUST-1093
+ORD-10383,2025-11-24,Laser Toner Cartridge,Office Supplies,1,71.1,71.1,24.72,West,Washington,Seattle,CUST-1023
+ORD-10553,2024-05-10,Filing Cabinet 3-Drawer,Furniture,3,208.05,624.15,62.5,Midwest,Ohio,Columbus,CUST-1135
+ORD-10486,2024-03-23,27-inch QHD Monitor,Electronics,2,279.65,559.3,90.39,West,Washington,Seattle,CUST-1027
+ORD-10730,2025-12-23,Noise-Cancel Headset,Electronics,2,134.1,268.2,61.31,West,California,Los Angeles,CUST-1030
+ORD-10676,2025-05-02,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.23,South,Georgia,Atlanta,CUST-1259
+ORD-10696,2024-03-30,27-inch QHD Monitor,Electronics,1,329.0,329.0,79.12,South,Florida,Miami,CUST-1187
+ORD-10804,2025-07-12,Copy Paper Case (10 reams),Office Supplies,2,48.0,96.0,16.71,East,New York,New York,CUST-1171
+ORD-10678,2025-10-10,Laser Toner Cartridge,Office Supplies,4,71.1,284.4,101.33,West,California,San Francisco,CUST-1034
+ORD-10061,2025-12-25,USB-C Docking Station,Electronics,5,179.0,895.0,286.44,West,California,San Francisco,CUST-1136
+ORD-10166,2024-12-22,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,12.57,Midwest,Ohio,Columbus,CUST-1002
+ORD-10833,2024-12-31,Noise-Cancel Headset,Electronics,4,141.55,566.2,148.18,East,New York,New York,CUST-1193
+ORD-10736,2024-03-26,Portable SSD 1TB,Accessories,1,109.0,109.0,33.42,Midwest,Illinois,Chicago,CUST-1055
+ORD-10740,2025-12-29,Noise-Cancel Headset,Electronics,3,149.0,447.0,123.2,South,Texas,Austin,CUST-1200
+ORD-10506,2025-05-17,Webcam Privacy Cover,Accessories,1,9.9,9.9,5.19,South,Florida,Miami,CUST-1115
+ORD-10105,2024-05-29,Noise-Cancel Headset,Electronics,3,126.65,379.95,71.63,West,California,San Francisco,CUST-1253
+ORD-10067,2024-04-26,Noise-Cancel Headset,Electronics,2,126.65,253.3,52.14,West,California,San Francisco,CUST-1140
+ORD-10806,2024-04-01,USB-C Docking Station,Electronics,6,152.15,912.9,234.44,Midwest,Illinois,Chicago,CUST-1231
+ORD-10659,2025-05-07,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,14.12,Midwest,Ohio,Columbus,CUST-1259
+ORD-10320,2024-07-21,Noise-Cancel Headset,Electronics,3,149.0,447.0,115.33,West,Washington,Seattle,CUST-1036
+ORD-10724,2025-11-16,Noise-Cancel Headset,Electronics,1,126.65,126.65,31.32,East,New York,New York,CUST-1191
+ORD-10790,2025-09-07,Webcam Privacy Cover,Accessories,1,11.0,11.0,6.18,West,Washington,Seattle,
+ORD-10081,2025-05-19,Braided HDMI Cable 2m,Accessories,1,15.2,15.2,7.41,West,California,Los Angeles,CUST-1215
+ORD-10221,2025-10-22,Portable SSD 1TB,Accessories,3,109.0,327.0,95.59,East,New York,New York,CUST-1014
+ORD-10649,2024-10-15,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,295.55,South,Florida,Miami,CUST-1056
+ORD-10576,2025-12-07,USB-C Docking Station,Electronics,3,170.05,510.15,158.87,East,Massachusetts,Boston,CUST-1057
+ORD-10386,2024-11-18,Copy Paper Case (10 reams),Office Supplies,2,40.8,81.6,9.54,Midwest,Ohio,Columbus,CUST-1166
+ORD-10626,2025-06-22,Laptop Sleeve 14in,Accessories,2,30.6,61.2,24.91,South,Texas,Austin,CUST-1019
+ORD-10529,2025-02-04,Gel Pen Pack (24ct),Office Supplies,2,18.0,36.0,16.61,East,Massachusetts,Boston,CUST-1146
+ORD-10689,2024-11-21,27-inch QHD Monitor,Electronics,1,296.1,296.1,61.3,West,California,San Francisco,CUST-1223
+ORD-10212,2024-09-30,USB-C Docking Station,Electronics,1,170.05,170.05,54.59,South,Georgia,Atlanta,CUST-1142
+ORD-10690,2025-01-19,Wireless Mech Keyboard,Electronics,3,101.15,303.45,79.83,East,Pennsylvania,Philadelphia,CUST-1228
+ORD-10544,2025-02-06,Dual Monitor Arm,Furniture,1,129.0,129.0,45.57,West,California,Los Angeles,CUST-1163
+ORD-10665,2025-11-23,Noise-Cancel Headset,Electronics,1,141.55,141.55,42.9,East,Pennsylvania,Philadelphia,CUST-1076
+ORD-10815,2025-03-13,Whiteboard Marker Set,Office Supplies,1,19.8,19.8,6.48,Midwest,Illinois,Chicago,
+ORD-10005,2025-10-12,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.89,West,California,San Francisco,CUST-1037
+ORD-10627,2024-07-26,Standing Desk 60in,Furniture,1,521.55,521.55,105.98,West,California,Los Angeles,CUST-1192
+ORD-10741,2025-01-29,Laptop Sleeve 14in,Accessories,3,32.3,96.9,43.18,East,New York,New York,CUST-1171
+ORD-10400,2024-01-20,Gel Pen Pack (24ct),Office Supplies,1,17.1,17.1,7.15,South,Georgia,Atlanta,CUST-1051
+ORD-10030,2024-09-28,Copy Paper Case (10 reams),Office Supplies,3,48.0,144.0,26.63,East,Massachusetts,Boston,CUST-1060
+ORD-10448,2025-02-19,ErgoMesh Office Chair,Furniture,2,389.0,778.0,205.73,East,New York,New York,CUST-1185
+ORD-10021,2024-11-28,Conference Side Table,Furniture,2,279.0,558.0,-55.38,West,Washington,Seattle,CUST-1052
+ORD-10127,2025-10-14,ErgoMesh Office Chair,Furniture,6,389.0,2334.0,671.94,East,New York,New York,CUST-1225
+ORD-10530,2024-11-29,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.39,West,Washington,Seattle,CUST-1050
+ORD-10410,2025-04-07,Dual Monitor Arm,Furniture,2,122.55,245.1,82.4,South,Georgia,Atlanta,CUST-1021
+ORD-10156,2024-08-25,27-inch QHD Monitor,Electronics,5,329.0,1645.0,383.99,South,Texas,Austin,CUST-1091
+ORD-10074,2025-12-11,Laser Toner Cartridge,Office Supplies,4,79.0,316.0,116.5,West,California,San Francisco,CUST-1221
+ORD-10109,2025-08-08,Laptop Sleeve 14in,Accessories,2,34.0,68.0,31.01,West,Washington,Seattle,CUST-1176
+ORD-10210,2024-02-03,Wireless Mech Keyboard,Electronics,2,119.0,238.0,86.17,West,Washington,Seattle,CUST-1122
+ORD-10497,2024-05-28,Braided HDMI Cable 2m,Accessories,6,16.0,96.0,51.05,West,California,San Francisco,CUST-1152
+ORD-10709,2024-11-08,Ergonomic Mouse Pad,Accessories,4,19.0,76.0,39.13,Midwest,Illinois,Chicago,CUST-1250
+ORD-10664,2025-10-28,Dual Monitor Arm,Furniture,1,129.0,129.0,45.63,East,New York,New York,CUST-1186
+ORD-10595,2025-06-24,USB-C Docking Station,Electronics,6,161.1,966.6,230.49,West,California,Los Angeles,CUST-1074
+ORD-10823,2025-12-24,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,317.98,East,New York,New York,CUST-1174
+ORD-10214,2025-03-14,Noise-Cancel Headset,Electronics,4,149.0,596.0,156.58,East,Pennsylvania,Philadelphia,CUST-1141
+ORD-10790,2024-10-18,27-inch QHD Monitor,Electronics,5,296.1,1480.5,234.11,Midwest,Illinois,Chicago,CUST-1009
+ORD-10747,2024-10-02,ProBook 14 Laptop,Electronics,2,901.55,1803.1,364.03,East,New York,New York,CUST-1233
+ORD-10754,2025-11-28,ErgoMesh Office Chair,Furniture,6,350.1,2100.6,454.37,South,Texas,Austin,CUST-1175
+ORD-10360,2025-01-06,ErgoMesh Office Chair,Furniture,1,389.0,389.0,89.47,East,New York,New York,CUST-1121
+ORD-10804,2025-04-30,Dual Monitor Arm,Furniture,2,129.0,258.0,89.14,East,New York,New York,CUST-1149
+ORD-10214,2025-11-29,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.92,West,California,San Francisco,CUST-1001
+ORD-10565,2024-05-10,Dual Monitor Arm,Furniture,2,129.0,258.0,83.97,West,California,Los Angeles,CUST-1040
+ORD-10124,2025-01-11,Whiteboard Marker Set,Office Supplies,5,20.9,104.5,39.15,West,Washington,Seattle,CUST-1096
+ORD-10214,2024-10-11,Whiteboard Marker Set,Office Supplies,6,22.0,132.0,54.99,South,Georgia,Atlanta,CUST-1048
+ORD-10259,2025-03-26,Filing Cabinet 3-Drawer,Furniture,2,219.0,438.0,70.16,West,California,Los Angeles,CUST-1044
+ORD-10076,2025-04-21,Whiteboard Marker Set,Office Supplies,5,19.8,99.0,34.54,West,California,San Francisco,CUST-1218
+ORD-10591,2024-11-29,Portable SSD 1TB,Accessories,2,109.0,218.0,65.84,East,Massachusetts,Boston,CUST-1174
+ORD-10460,2024-07-03,ProBook 14 Laptop,Electronics,4,949.0,3796.0,770.21,West,California,San Francisco,CUST-1054
+ORD-10642,2025-03-18,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,293.48,Midwest,Illinois,Chicago,CUST-1023
+ORD-10210,2025-03-27,USB-C Docking Station,Electronics,3,152.15,456.45,119.87,Midwest,Ohio,Columbus,CUST-1153
+ORD-10385,2024-07-02,USB-C Docking Station,Electronics,3,161.1,483.3,122.58,East,New York,New York,CUST-1235
+ORD-10318,2024-12-18,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.7,South,Georgia,Atlanta,CUST-1130
+ORD-10158,2024-07-16,Gel Pen Pack (24ct),Office Supplies,4,16.2,64.8,24.7,South,Florida,Miami,CUST-1206
+ORD-10711,2025-05-18,Noise-Cancel Headset,Electronics,2,141.55,283.1,64.56,East,New York,New York,
+ORD-10680,2024-10-24,Webcam Privacy Cover,Accessories,5,9.35,46.75,24.21,West,California,San Francisco,CUST-1189
+ORD-10133,2024-05-12,27-inch QHD Monitor,Electronics,4,296.1,1184.4,198.08,Midwest,Illinois,Chicago,CUST-1085
+ORD-10236,2024-12-01,Copy Paper Case (10 reams),Office Supplies,2,48.0,96.0,19.6,South,Texas,Austin,CUST-1134
+ORD-10288,2024-06-13,Standing Desk 60in,Furniture,3,521.55,1564.65,287.81,East,New York,New York,CUST-1002
+ORD-10239,2025-04-17,Heavy-Duty Stapler,Office Supplies,4,24.7,98.8,33.31,Midwest,Illinois,Chicago,CUST-1196
+ORD-10214,2025-04-14,Wireless Mech Keyboard,Electronics,4,113.05,452.2,133.37,East,Pennsylvania,Philadelphia,CUST-1220
+ORD-10683,2024-10-30,Portable SSD 1TB,Accessories,1,92.65,92.65,19.99,East,New York,New York,CUST-1018
+ORD-10538,2025-07-17,Laptop Sleeve 14in,Accessories,3,34.0,102.0,49.85,South,Florida,Miami,CUST-1043
+ORD-10713,2025-03-25,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,5.93,West,Washington,Seattle,CUST-1098
+ORD-10704,2025-12-04,Noise-Cancel Headset,Electronics,1,134.1,134.1,35.38,West,California,San Francisco,CUST-1028
+ORD-10384,2025-06-15,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,16.71,South,Texas,Austin,CUST-1128
+ORD-10419,2025-08-15,Conference Side Table,Furniture,1,265.05,265.05,-15.08,West,California,San Francisco,CUST-1219
+ORD-10039,2024-10-12,Ergonomic Mouse Pad,Accessories,6,17.1,102.6,43.13,South,Florida,Miami,CUST-1227
+ORD-10592,2025-11-17,Wireless Mech Keyboard,Electronics,4,101.15,404.6,94.87,South,Texas,Austin,CUST-1159
+ORD-10365,2025-06-19,Laptop Sleeve 14in,Accessories,2,28.9,57.8,24.64,West,Washington,Seattle,CUST-1245
+ORD-10221,2024-09-02,Laptop Sleeve 14in,Accessories,3,34.0,102.0,47.15,West,California,San Francisco,CUST-1007
+ORD-10172,2024-07-11,Standing Desk 60in,Furniture,2,549.0,1098.0,224.27,East,Pennsylvania,Philadelphia,CUST-1008
+ORD-10075,2025-06-27,ErgoMesh Office Chair,Furniture,1,389.0,389.0,104.55,East,Pennsylvania,Philadelphia,CUST-1196
+ORD-10211,2025-08-25,Portable SSD 1TB,Accessories,3,109.0,327.0,91.33,South,Georgia,Atlanta,CUST-1106
+ORD-10441,2024-04-25,ErgoMesh Office Chair,Furniture,1,389.0,389.0,104.39,East,New York,New York,CUST-1066
+ORD-10656,2025-01-25,ProBook 14 Laptop,Electronics,1,901.55,901.55,138.03,West,California,Los Angeles,CUST-1099
+ORD-10132,2025-02-11,Heavy-Duty Stapler,Office Supplies,4,26.0,104.0,34.32,East,New York,New York,CUST-1163
+ORD-10324,2025-05-28,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.65,West,Washington,Seattle,CUST-1085
+ORD-10237,2024-05-23,Dual Monitor Arm,Furniture,1,122.55,122.55,35.21,West,California,San Francisco,CUST-1044
+ORD-10284,2025-05-16,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.25,West,California,Los Angeles,CUST-1068
+ORD-10584,2025-07-06,Conference Side Table,Furniture,3,251.1,753.3,-102.57,West,California,Los Angeles,CUST-1031
+ORD-10646,2025-09-13,Braided HDMI Cable 2m,Accessories,3,16.0,48.0,23.34,West,California,Los Angeles,CUST-1006
+ORD-10598,2025-02-20,Dual Monitor Arm,Furniture,5,129.0,645.0,194.49,West,California,San Francisco,CUST-1052
+ORD-10277,2024-08-15,Laptop Sleeve 14in,Accessories,5,28.9,144.5,55.08,East,Massachusetts,Boston,CUST-1154
+ORD-10544,2024-12-06,USB-C Docking Station,Electronics,4,152.15,608.6,135.95,South,Georgia,Atlanta,CUST-1034
+ORD-10445,2025-09-02,Laptop Sleeve 14in,Accessories,3,34.0,102.0,43.58,West,Washington,Seattle,CUST-1072
+ORD-10006,2024-06-24,Whiteboard Marker Set,Office Supplies,2,18.7,37.4,13.37,West,California,Los Angeles,CUST-1113
+ORD-10116,2025-01-26,ErgoMesh Office Chair,Furniture,4,350.1,1400.4,260.58,East,New York,New York,CUST-1129
+ORD-10067,2024-01-02,Standing Desk 60in,Furniture,2,494.1,988.2,193.21,East,New York,New York,CUST-1227
+ORD-10380,2025-10-01,Whiteboard Marker Set,Office Supplies,2,19.8,39.6,15.08,East,New York,New York,CUST-1098
+ORD-10442,2025-02-19,Wireless Mech Keyboard,Electronics,4,107.1,428.4,125.04,West,Washington,Seattle,CUST-1212
+ORD-10541,2024-04-02,Laser Toner Cartridge,Office Supplies,1,71.1,71.1,25.17,West,California,San Francisco,CUST-1121
+ORD-10137,2025-12-02,27-inch QHD Monitor,Electronics,1,312.55,312.55,67.59,East,New York,New York,CUST-1105
+ORD-10640,2025-05-29,Standing Desk 60in,Furniture,1,549.0,549.0,118.4,East,New York,New York,CUST-1205
+ORD-10102,2025-03-03,Laser Toner Cartridge,Office Supplies,1,71.1,71.1,23.59,West,Washington,Seattle,CUST-1186
+ORD-10828,2024-11-27,27-inch QHD Monitor,Electronics,2,329.0,658.0,133.57,Midwest,Illinois,Chicago,CUST-1038
+ORD-10352,2025-11-19,Laptop Sleeve 14in,Accessories,6,34.0,204.0,91.65,West,California,Los Angeles,CUST-1256
+ORD-10215,2025-01-04,ErgoMesh Office Chair,Furniture,1,330.65,330.65,58.51,West,Washington,Seattle,CUST-1120
+ORD-10742,2025-12-31,Braided HDMI Cable 2m,Accessories,2,14.4,28.8,14.42,East,New York,New York,CUST-1197
+ORD-10550,2024-01-30,Portable SSD 1TB,Accessories,2,109.0,218.0,56.59,West,California,Los Angeles,CUST-1235
+ORD-10331,2025-02-24,ErgoMesh Office Chair,Furniture,3,350.1,1050.3,206.03,South,Florida,Miami,CUST-1176
+ORD-10726,2025-11-01,Whiteboard Marker Set,Office Supplies,5,22.0,110.0,48.99,West,California,Los Angeles,CUST-1176
+ORD-10589,2024-12-29,Conference Side Table,Furniture,4,279.0,1116.0,-95.25,East,New York,New York,CUST-1251
+ORD-10687,2024-07-18,Laser Toner Cartridge,Office Supplies,3,71.1,213.3,77.7,West,California,San Francisco,CUST-1028
+ORD-10263,2025-04-29,Noise-Cancel Headset,Electronics,2,126.65,253.3,60.28,West,California,Los Angeles,CUST-1020
+ORD-10549,2025-05-21,Standing Desk 60in,Furniture,5,549.0,2745.0,557.34,South,Texas,Austin,CUST-1254
+ORD-10743,2024-05-22,Braided HDMI Cable 2m,Accessories,6,15.2,91.2,43.49,West,California,San Francisco,CUST-1115
+ORD-10036,2024-08-28,Standing Desk 60in,Furniture,1,549.0,549.0,109.57,West,California,Los Angeles,CUST-1244
+ORD-10539,2024-11-01,Heavy-Duty Stapler,Office Supplies,5,22.1,110.5,33.71,South,Georgia,Atlanta,CUST-1047
+ORD-10807,2024-02-12,USB-C Docking Station,Electronics,2,170.05,340.1,99.59,South,Florida,Miami,CUST-1178
+ORD-10461,2024-12-25,Standing Desk 60in,Furniture,1,494.1,494.1,70.34,West,California,Los Angeles,CUST-1112
+ORD-10663,2025-08-02,Filing Cabinet 3-Drawer,Furniture,3,186.15,558.45,33.72,South,Texas,Austin,CUST-1189
+ORD-10666,2025-09-08,ErgoMesh Office Chair,Furniture,1,389.0,389.0,105.63,East,Pennsylvania,Philadelphia,CUST-1197
+ORD-10564,2025-06-23,Conference Side Table,Furniture,2,279.0,558.0,-15.3,East,New York,New York,CUST-1245
+ORD-10249,2025-08-04,Portable SSD 1TB,Accessories,1,98.1,98.1,18.97,East,Massachusetts,Boston,CUST-1255
+ORD-10088,2025-03-12,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.71,East,New York,New York,CUST-1076
+ORD-10625,2024-10-24,Webcam Privacy Cover,Accessories,4,11.0,44.0,25.0,South,Florida,Miami,CUST-1241
+ORD-10655,2024-06-04,Dual Monitor Arm,Furniture,5,116.1,580.5,182.33,East,Massachusetts,Boston,CUST-1228
+ORD-10180,2024-07-02,Noise-Cancel Headset,Electronics,1,134.1,134.1,33.14,West,California,San Francisco,CUST-1182
+ORD-10415,2024-05-06,Copy Paper Case (10 reams),Office Supplies,1,40.8,40.8,4.62,South,Texas,Austin,CUST-1082
+ORD-10522,2024-03-12,Copy Paper Case (10 reams),Office Supplies,1,40.8,40.8,4.97,Midwest,Illinois,Chicago,CUST-1054
+ORD-10300,2025-02-06,Standing Desk 60in,Furniture,3,549.0,1647.0,396.22,South,Florida,Miami,CUST-1024
+ORD-10728,2025-02-03,ErgoMesh Office Chair,Furniture,1,350.1,350.1,67.37,West,California,Los Angeles,CUST-1005
+ORD-10262,2025-07-30,Copy Paper Case (10 reams),Office Supplies,4,48.0,192.0,34.68,South,Georgia,Atlanta,CUST-1249
+ORD-10313,2024-06-20,Wireless Mech Keyboard,Electronics,1,101.15,101.15,29.78,East,New York,New York,CUST-1218
+ORD-10290,2024-05-21,Copy Paper Case (10 reams),Office Supplies,5,43.2,216.0,27.32,West,California,San Francisco,CUST-1048
+ORD-10395,2025-02-06,Wireless Mech Keyboard,Electronics,1,119.0,119.0,43.19,East,Massachusetts,Boston,CUST-1076
+ORD-10384,2025-06-22,27-inch QHD Monitor,Electronics,2,296.1,592.2,125.8,East,Massachusetts,Boston,CUST-1007
+ORD-10100,2025-03-16,Dual Monitor Arm,Furniture,2,109.65,219.3,60.75,West,Washington,Seattle,CUST-1037
+ORD-10059,2025-12-03,Webcam Privacy Cover,Accessories,5,11.0,55.0,32.42,West,California,San Francisco,CUST-1061
+ORD-10757,2024-11-12,Wireless Mech Keyboard,Electronics,2,113.05,226.1,68.42,Midwest,Illinois,Chicago,CUST-1152
+ORD-10517,2024-07-23,Wireless Mech Keyboard,Electronics,1,101.15,101.15,31.14,West,Washington,Seattle,CUST-1179
+ORD-10018,2024-06-17,Filing Cabinet 3-Drawer,Furniture,5,208.05,1040.25,104.36,Midwest,Ohio,Columbus,CUST-1250
+ORD-10319,2024-07-04,Braided HDMI Cable 2m,Accessories,2,14.4,28.8,12.7,West,California,San Francisco,CUST-1035
+ORD-10026,2025-12-08,Copy Paper Case (10 reams),Office Supplies,2,48.0,96.0,17.7,East,New York,New York,CUST-1022
+ORD-10094,2025-11-04,ErgoMesh Office Chair,Furniture,1,389.0,389.0,114.26,West,California,Los Angeles,CUST-1180
+ORD-10077,2024-10-29,Gel Pen Pack (24ct),Office Supplies,1,16.2,16.2,6.87,South,Florida,Miami,CUST-1026
+ORD-10551,2024-09-19,27-inch QHD Monitor,Electronics,1,329.0,329.0,78.19,East,New York,New York,CUST-1182
+ORD-10673,2025-06-16,Laptop Sleeve 14in,Accessories,3,30.6,91.8,37.58,Midwest,Illinois,Chicago,CUST-1190
+ORD-10532,2025-12-13,Laser Toner Cartridge,Office Supplies,2,75.05,150.1,51.53,West,California,San Francisco,CUST-1051
+ORD-10412,2025-03-08,Ergonomic Mouse Pad,Accessories,5,18.05,90.25,43.67,Midwest,Illinois,Chicago,CUST-1232
+ORD-10785,2025-10-22,USB-C Docking Station,Electronics,1,179.0,179.0,54.48,West,Washington,Seattle,CUST-1096
+ORD-10197,2024-12-05,ProBook 14 Laptop,Electronics,1,949.0,949.0,200.1,East,New York,New York,CUST-1114
+ORD-10603,2025-11-19,Laptop Sleeve 14in,Accessories,3,30.6,91.8,35.02,East,New York,New York,CUST-1040
+ORD-10090,2025-03-16,Braided HDMI Cable 2m,Accessories,3,16.0,48.0,24.69,South,Texas,Austin,CUST-1117
+ORD-10125,2024-07-03,Wireless Mech Keyboard,Electronics,1,119.0,119.0,38.62,West,Washington,Seattle,CUST-1219
+ORD-10012,2025-01-06,27-inch QHD Monitor,Electronics,1,296.1,296.1,68.33,West,California,Los Angeles,CUST-1044
+ORD-10334,2024-11-14,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,12.4,South,Texas,Austin,CUST-1051
+ORD-10733,2025-11-17,ErgoMesh Office Chair,Furniture,4,369.55,1478.2,373.23,West,California,San Francisco,CUST-1097
+ORD-10150,2025-09-18,27-inch QHD Monitor,Electronics,3,296.1,888.3,152.42,South,Texas,Austin,CUST-1167
+ORD-10573,2024-11-01,Portable SSD 1TB,Accessories,5,109.0,545.0,144.9,West,California,San Francisco,CUST-1224
+ORD-10470,2024-04-09,Webcam Privacy Cover,Accessories,1,11.0,11.0,5.71,West,California,San Francisco,CUST-1113
+ORD-10728,2025-06-09,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.81,South,Texas,Austin,CUST-1138
+ORD-10625,2025-09-21,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,14.78,East,New York,New York,CUST-1165
+ORD-10113,2024-04-13,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.69,East,New York,New York,CUST-1068
+ORD-10687,2025-12-27,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.5,East,Pennsylvania,Philadelphia,CUST-1075
+ORD-10802,2024-10-09,Gel Pen Pack (24ct),Office Supplies,2,18.0,36.0,15.03,East,Massachusetts,Boston,CUST-1138
+ORD-10304,2025-12-11,Copy Paper Case (10 reams),Office Supplies,2,43.2,86.4,13.02,South,Texas,Austin,CUST-1214
+ORD-10066,2025-04-26,USB-C Docking Station,Electronics,4,179.0,716.0,216.9,West,Washington,Seattle,CUST-1254
+ORD-10088,2024-12-14,Whiteboard Marker Set,Office Supplies,3,22.0,66.0,24.74,East,New York,New York,CUST-1246
+ORD-10737,2024-12-12,Noise-Cancel Headset,Electronics,2,134.1,268.2,74.13,West,California,San Francisco,CUST-1084
+ORD-10253,2024-04-17,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,7.99,West,California,San Francisco,CUST-1048
+ORD-10214,2025-05-21,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,60.88,South,Florida,Miami,CUST-1249
+ORD-10824,2024-05-23,Conference Side Table,Furniture,5,279.0,1395.0,-37.26,South,Texas,Austin,CUST-1248
+ORD-10195,2025-11-22,Noise-Cancel Headset,Electronics,3,141.55,424.65,99.12,West,California,Los Angeles,CUST-1246
+ORD-10452,2024-12-17,Whiteboard Marker Set,Office Supplies,2,20.9,41.8,16.44,West,California,San Francisco,CUST-1170
+ORD-10106,2025-12-31,Portable SSD 1TB,Accessories,1,92.65,92.65,17.4,East,Massachusetts,Boston,CUST-1226
+ORD-10497,2024-12-18,ErgoMesh Office Chair,Furniture,2,389.0,778.0,228.45,East,New York,New York,CUST-1208
+ORD-10826,2025-08-17,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.43,East,Massachusetts,Boston,CUST-1082
+ORD-10504,2024-11-06,Laser Toner Cartridge,Office Supplies,1,71.1,71.1,25.28,South,Georgia,Atlanta,CUST-1046
+ORD-10675,2025-01-03,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,7.93,South,Texas,Austin,CUST-1042
+ORD-10575,2024-04-13,Dual Monitor Arm,Furniture,1,129.0,129.0,46.43,East,New York,New York,CUST-1184
+ORD-10822,2024-12-29,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.77,East,New York,New York,CUST-1258
+ORD-10754,2024-02-08,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,5.8,West,California,San Francisco,CUST-1119
+ORD-10093,2024-12-24,Filing Cabinet 3-Drawer,Furniture,2,208.05,416.1,60.38,West,Washington,Seattle,CUST-1014
+ORD-10424,2025-10-14,Conference Side Table,Furniture,1,279.0,279.0,-21.03,East,Massachusetts,Boston,CUST-1260
+ORD-10606,2025-12-21,Standing Desk 60in,Furniture,6,466.65,2799.9,403.71,West,California,Los Angeles,CUST-1143
+ORD-10729,2024-06-24,Conference Side Table,Furniture,1,279.0,279.0,-6.87,East,New York,New York,CUST-1143
+ORD-10731,2024-11-11,ProBook 14 Laptop,Electronics,2,854.1,1708.2,228.07,West,California,San Francisco,CUST-1196
+ORD-10782,2025-05-22,Standing Desk 60in,Furniture,1,549.0,549.0,129.0,Midwest,Illinois,Chicago,CUST-1144
+ORD-10172,2024-02-29,Noise-Cancel Headset,Electronics,2,149.0,298.0,79.35,East,New York,New York,CUST-1041
+ORD-10817,2025-02-06,Whiteboard Marker Set,Office Supplies,4,19.8,79.2,28.66,East,Pennsylvania,Philadelphia,CUST-1028
+ORD-10358,2025-11-20,Whiteboard Marker Set,Office Supplies,4,20.9,83.6,33.16,South,Texas,Austin,CUST-1238
+ORD-10487,2025-01-09,Copy Paper Case (10 reams),Office Supplies,1,43.2,43.2,6.97,West,California,San Francisco,CUST-1105
+ORD-10612,2024-12-03,Noise-Cancel Headset,Electronics,1,141.55,141.55,32.82,West,California,San Francisco,CUST-1222
+ORD-10063,2024-08-25,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.77,West,California,Los Angeles,CUST-1102
+ORD-10376,2024-11-28,Webcam Privacy Cover,Accessories,1,11.0,11.0,5.62,South,Florida,Miami,CUST-1022
+ORD-10416,2024-11-04,Laptop Sleeve 14in,Accessories,2,34.0,68.0,31.87,East,New York,New York,CUST-1253
+ORD-10262,2024-03-09,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.35,East,New York,New York,CUST-1007
+ORD-10065,2025-09-10,Webcam Privacy Cover,Accessories,2,11.0,22.0,12.98,West,California,San Francisco,CUST-1138
+ORD-10620,2024-01-07,ProBook 14 Laptop,Electronics,2,949.0,1898.0,366.78,West,California,San Francisco,CUST-1100
+ORD-10305,2025-06-30,ProBook 14 Laptop,Electronics,2,949.0,1898.0,380.49,South,Florida,Miami,CUST-1028
+ORD-10639,2024-08-26,Whiteboard Marker Set,Office Supplies,1,19.8,19.8,6.45,East,New York,New York,CUST-1168
+ORD-10327,2024-05-22,Ergonomic Mouse Pad,Accessories,3,19.0,57.0,25.77,West,California,Los Angeles,CUST-1081
+ORD-10180,2025-02-25,Filing Cabinet 3-Drawer,Furniture,2,219.0,438.0,44.4,East,New York,New York,CUST-1221
+ORD-10806,2025-06-23,Copy Paper Case (10 reams),Office Supplies,4,45.6,182.4,31.85,Midwest,Illinois,Chicago,CUST-1142
+ORD-10006,2024-06-24,Whiteboard Marker Set,Office Supplies,2,18.7,37.4,13.37,West,California,Los Angeles,CUST-1113
+ORD-10555,2025-11-04,Standing Desk 60in,Furniture,1,549.0,549.0,106.86,East,New York,New York,CUST-1241
+ORD-10233,2025-06-01,Wireless Mech Keyboard,Electronics,2,119.0,238.0,79.68,South,Florida,Miami,CUST-1067
+ORD-10336,2024-10-08,Standing Desk 60in,Furniture,3,549.0,1647.0,350.33,West,Washington,Seattle,CUST-1055
+ORD-10172,invalid-date,Standing Desk 60in,Furniture,1,521.55,521.55,110.25,South,Texas,Austin,CUST-1021
+ORD-10269,2024-12-24,Filing Cabinet 3-Drawer,Furniture,3,186.15,558.45,22.19,South,Florida,Miami,CUST-1015
+ORD-10788,2024-04-15,Wireless Mech Keyboard,Electronics,2,101.15,202.3,53.86,South,Texas,Austin,CUST-1223
+ORD-10587,2025-04-11,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,16.9,South,Texas,Austin,CUST-1210
+ORD-10181,2025-02-10,Whiteboard Marker Set,Office Supplies,2,18.7,37.4,11.99,Midwest,Illinois,Chicago,CUST-1042
+ORD-10245,2025-11-03,27-inch QHD Monitor,Electronics,3,329.0,987.0,242.86,East,New York,New York,CUST-1199
+ORD-10182,2025-10-27,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,13.06,West,California,San Francisco,CUST-1005
+ORD-10219,2024-06-17,Noise-Cancel Headset,Electronics,5,134.1,670.5,174.28,South,Texas,Austin,CUST-1112
+ORD-10430,2024-11-18,Wireless Mech Keyboard,Electronics,2,119.0,238.0,78.47,West,California,Los Angeles,CUST-1155
+ORD-10614,2025-11-22,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,55.02,East,New York,New York,CUST-1035
+ORD-10148,2025-08-20,ProBook 14 Laptop,Electronics,2,949.0,1898.0,469.5,South,Georgia,Atlanta,CUST-1117
+ORD-10203,2025-11-20,Standing Desk 60in,Furniture,1,466.65,466.65,82.69,West,Washington,Seattle,CUST-1033
+ORD-10712,2025-02-08,ErgoMesh Office Chair,Furniture,2,389.0,778.0,177.93,West,Washington,Seattle,CUST-1225
+ORD-10734,2024-03-14,Gel Pen Pack (24ct),Office Supplies,1,16.2,16.2,5.93,East,New York,New York,CUST-1007
+ORD-10765,2025-03-23,Gel Pen Pack (24ct),Office Supplies,4,16.2,64.8,27.06,East,Pennsylvania,Philadelphia,CUST-1102
+ORD-10774,2024-06-26,ErgoMesh Office Chair,Furniture,2,389.0,778.0,215.35,West,California,Los Angeles,CUST-1065
+ORD-10491,2025-11-29,Copy Paper Case (10 reams),Office Supplies,2,40.8,81.6,10.94,West,California,San Francisco,CUST-1150
+ORD-10348,2024-07-30,Portable SSD 1TB,Accessories,2,109.0,218.0,52.23,South,Florida,Miami,CUST-1041
+ORD-10678,2024-10-14,Laptop Sleeve 14in,Accessories,6,28.9,173.4,62.83,West,California,Los Angeles,CUST-1070
+ORD-10042,2024-11-23,Noise-Cancel Headset,Electronics,1,126.65,126.65,24.66,West,California,San Francisco,CUST-1110
+ORD-10586,2024-05-27,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,6.42,East,New York,New York,CUST-1061
+ORD-10393,2025-03-20,Dual Monitor Arm,Furniture,3,116.1,348.3,107.73,South,Georgia,Atlanta,CUST-1196
+ORD-10623,2024-04-23,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.3,West,California,Los Angeles,CUST-1223
+ORD-10091,2025-04-09,Laser Toner Cartridge,Office Supplies,2,67.15,134.3,39.34,South,Texas,Austin,CUST-1079
+ORD-10546,2025-10-18,Conference Side Table,Furniture,1,279.0,279.0,-25.43,West,Washington,Seattle,CUST-1128
+ORD-10400,2025-09-24,ProBook 14 Laptop,Electronics,1,806.65,806.65,100.19,East,New York,New York,CUST-1185
+ORD-10312,2025-07-10,Dual Monitor Arm,Furniture,4,109.65,438.6,104.85,West,California,San Francisco,CUST-1185
+ORD-10816,2024-05-23,Dual Monitor Arm,Furniture,2,129.0,258.0,74.87,West,California,Los Angeles,CUST-1151
+ORD-10755,2024-05-14,Heavy-Duty Stapler,Office Supplies,1,22.1,22.1,6.95,West,Washington,Seattle,CUST-1199
+ORD-10727,2024-06-19,Noise-Cancel Headset,Electronics,1,134.1,134.1,28.14,East,Pennsylvania,Philadelphia,CUST-1098
+ORD-10767,2025-11-13,Conference Side Table,Furniture,2,279.0,558.0,-24.58,West,California,San Francisco,CUST-1234
+ORD-10374,2025-11-28,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,326.27,Midwest,Illinois,Chicago,CUST-1063
+ORD-10831,2024-01-25,Noise-Cancel Headset,Electronics,5,149.0,745.0,232.4,West,California,Los Angeles,CUST-1037
+ORD-10167,2024-07-12,Heavy-Duty Stapler,Office Supplies,2,26.0,52.0,17.64,West,California,San Francisco,CUST-1035
+ORD-10692,2024-11-06,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,8.53,Midwest,Ohio,Columbus,CUST-1033
+ORD-10065,2025-04-24,Filing Cabinet 3-Drawer,Furniture,2,208.05,416.1,46.82,East,Pennsylvania,Philadelphia,CUST-1222
+ORD-10484,2024-09-03,Heavy-Duty Stapler,Office Supplies,5,26.0,130.0,45.33,South,Texas,Austin,CUST-1123
+ORD-10764,2025-12-30,Standing Desk 60in,Furniture,3,549.0,1647.0,320.71,East,New York,New York,CUST-1028
+ORD-10286,2024-02-19,USB-C Docking Station,Electronics,2,170.05,340.1,87.54,West,California,San Francisco,CUST-1130
+ORD-10667,2025-10-23,ErgoMesh Office Chair,Furniture,4,389.0,1556.0,428.44,South,Georgia,Atlanta,CUST-1257
+ORD-10542,2025-12-18,Dual Monitor Arm,Furniture,6,129.0,774.0,239.2,East,New York,New York,CUST-1189
+ORD-10489,2025-05-12,Laptop Sleeve 14in,Accessories,3,28.9,86.7,36.29,South,Florida,Miami,CUST-1150
+ORD-10025,2024-05-13,Whiteboard Marker Set,Office Supplies,2,20.9,41.8,16.4,West,California,Los Angeles,CUST-1058
+ORD-10436,2025-07-16,Conference Side Table,Furniture,2,279.0,558.0,-52.62,West,California,San Francisco,CUST-1174
+ORD-10611,2024-09-12,Wireless Mech Keyboard,Electronics,3,119.0,357.0,107.9,West,Washington,Seattle,CUST-1222
+ORD-10284,2024-10-24,Ergonomic Mouse Pad,Accessories,1,16.15,16.15,7.3,East,New York,New York,CUST-1176
+ORD-10161,2025-11-11,Portable SSD 1TB,Accessories,4,109.0,436.0,118.61,South,Texas,Austin,CUST-1186
+ORD-10256,2025-08-08,27-inch QHD Monitor,Electronics,2,312.55,625.1,115.34,East,New York,New York,CUST-1246
+ORD-10532,2024-11-12,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,29.16,East,New York,New York,CUST-1224
+ORD-10435,2024-10-06,ProBook 14 Laptop,Electronics,6,854.1,5124.6,851.32,West,California,Los Angeles,CUST-1106
+ORD-10579,2025-06-01,Heavy-Duty Stapler,Office Supplies,2,22.1,44.2,12.03,West,California,Los Angeles,CUST-1216
+ORD-10379,2024-08-26,Copy Paper Case (10 reams),Office Supplies,4,45.6,182.4,33.95,East,New York,New York,CUST-1011
+ORD-10551,2025-04-25,Gel Pen Pack (24ct),Office Supplies,3,15.3,45.9,16.67,West,Washington,Seattle,CUST-1217
+ORD-10576,2025-09-17,USB-C Docking Station,Electronics,4,179.0,716.0,222.38,South,Florida,Miami,CUST-1086
+ORD-10534,2024-12-21,Conference Side Table,Furniture,2,279.0,558.0,-36.47,East,Pennsylvania,Philadelphia,CUST-1161
+ORD-10693,2025-07-04,ProBook 14 Laptop,Electronics,2,854.1,1708.2,320.59,South,Florida,Miami,CUST-1251
+ORD-10232,2024-12-02,USB-C Docking Station,Electronics,1,179.0,179.0,54.34,South,Texas,Austin,CUST-1031
+ORD-10594,2025-06-30,27-inch QHD Monitor,Electronics,2,329.0,658.0,149.5,West,Washington,Seattle,CUST-1093
+ORD-10159,2024-07-08,ProBook 14 Laptop,Electronics,1,949.0,949.0,195.25,Midwest,Illinois,Chicago,CUST-1137
+ORD-10455,2024-04-24,Noise-Cancel Headset,Electronics,3,149.0,447.0,140.64,Midwest,Illinois,Chicago,CUST-1134
+ORD-10078,2024-12-12,Wireless Mech Keyboard,Electronics,1,119.0,119.0,43.89,East,New York,New York,CUST-1204
+ORD-10020,2025-06-27,Wireless Mech Keyboard,Electronics,4,119.0,476.0,165.46,Midwest,Illinois,Chicago,CUST-1121
+ORD-10758,2025-03-28,USB-C Docking Station,Electronics,6,170.05,1020.3,255.76,West,California,San Francisco,CUST-1147
+ORD-10115,2025-11-23,Portable SSD 1TB,Accessories,1,92.65,92.65,20.87,Midwest,Illinois,Chicago,CUST-1120
+ORD-10216,2024-11-03,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.47,West,California,San Francisco,CUST-1005
+ORD-10700,2025-12-14,Webcam Privacy Cover,Accessories,3,9.9,29.7,15.25,South,Texas,Austin,CUST-1215
+ORD-10779,2025-05-10,Ergonomic Mouse Pad,Accessories,3,19.0,57.0,25.96,West,California,San Francisco,CUST-1016
+ORD-10121,2025-06-03,Laptop Sleeve 14in,Accessories,1,32.3,32.3,15.37,West,Washington,Seattle,CUST-1130
+ORD-10762,2024-07-23,Laser Toner Cartridge,Office Supplies,6,75.05,450.3,150.63,West,California,San Francisco,CUST-1244
+ORD-10464,2025-03-17,Whiteboard Marker Set,Office Supplies,3,22.0,66.0,24.6,East,Massachusetts,Boston,CUST-1037
+ORD-10220,2024-04-12,Gel Pen Pack (24ct),Office Supplies,2,17.1,34.2,13.77,West,California,San Francisco,CUST-1072
+ORD-10798,2025-08-14,USB-C Docking Station,Electronics,3,179.0,537.0,145.7,West,California,San Francisco,CUST-1236
+ORD-10280,2024-07-24,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,5.93,Midwest,Ohio,Columbus,CUST-1042
+ORD-10486,2025-12-08,Heavy-Duty Stapler,Office Supplies,3,22.1,66.3,21.76,West,California,San Francisco,CUST-1107
+ORD-10740,2024-04-22,Conference Side Table,Furniture,2,251.1,502.2,-59.41,Midwest,Illinois,Chicago,CUST-1185
+ORD-10303,2025-10-01,Noise-Cancel Headset,Electronics,6,126.65,759.9,197.96,East,Pennsylvania,Philadelphia,CUST-1092
+ORD-10249,2025-12-26,Noise-Cancel Headset,Electronics,1,149.0,149.0,48.56,East,Pennsylvania,Philadelphia,CUST-1201
+ORD-10267,2024-11-24,Copy Paper Case (10 reams),Office Supplies,3,48.0,144.0,25.84,West,California,San Francisco,CUST-1238
+ORD-10582,2025-04-01,Portable SSD 1TB,Accessories,3,92.65,277.95,55.0,South,Georgia,Atlanta,CUST-1177
+ORD-10453,2024-10-28,Portable SSD 1TB,Accessories,3,92.65,277.95,62.62,West,California,San Francisco,CUST-1134
+ORD-10243,2025-05-11,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,54.05,East,New York,New York,CUST-1113
+ORD-10752,2024-12-31,Ergonomic Mouse Pad,Accessories,1,18.05,18.05,8.58,Midwest,Illinois,Chicago,CUST-1067
+ORD-10110,2024-10-16,Portable SSD 1TB,Accessories,1,92.65,92.65,19.85,South,Texas,Austin,CUST-1034
+ORD-10212,2024-05-09,Noise-Cancel Headset,Electronics,3,149.0,447.0,138.98,West,California,San Francisco,CUST-1202
+ORD-10644,invalid-date,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,6.7,East,New York,New York,CUST-1237
+ORD-10315,2025-09-25,27-inch QHD Monitor,Electronics,3,329.0,987.0,225.64,South,Texas,Austin,CUST-1258
+ORD-10749,2024-07-18,Copy Paper Case (10 reams),Office Supplies,2,48.0,96.0,14.62,West,California,San Francisco,CUST-1145
+ORD-10799,2024-01-30,Copy Paper Case (10 reams),Office Supplies,1,43.2,43.2,4.83,East,New York,New York,CUST-1221
+ORD-10309,2024-10-30,USB-C Docking Station,Electronics,2,170.05,340.1,91.77,South,Texas,Austin,CUST-1136
+ORD-10510,2025-10-05,ErgoMesh Office Chair,Furniture,2,389.0,778.0,222.62,West,California,San Francisco,CUST-1155
+ORD-10605,2025-09-20,Dual Monitor Arm,Furniture,1,122.55,122.55,41.04,South,Florida,Miami,CUST-1019
+ORD-10611,2024-07-18,ProBook 14 Laptop,Electronics,6,949.0,5694.0,1413.52,South,Georgia,Atlanta,CUST-1217
+ORD-10277,2024-12-09,Dual Monitor Arm,Furniture,3,129.0,387.0,121.38,West,California,Los Angeles,CUST-1170
+ORD-10425,2024-01-07,Gel Pen Pack (24ct),Office Supplies,3,16.2,48.6,20.99,West,Washington,Seattle,CUST-1090
+ORD-10242,2025-06-22,Braided HDMI Cable 2m,Accessories,4,15.2,60.8,31.62,Midwest,Ohio,Columbus,CUST-1184
+ORD-10153,2025-12-13,Webcam Privacy Cover,Accessories,1,11.0,11.0,6.2,West,California,San Francisco,CUST-1116
+ORD-10176,2025-11-01,Laptop Sleeve 14in,Accessories,6,28.9,173.4,71.38,West,Washington,Seattle,CUST-1236
+ORD-10696,2024-06-24,ProBook 14 Laptop,Electronics,1,949.0,949.0,233.17,Midwest,Illinois,Chicago,CUST-1151
+ORD-10382,2025-04-05,Copy Paper Case (10 reams),Office Supplies,2,40.8,81.6,10.03,West,California,Los Angeles,CUST-1095
+ORD-10084,2024-05-05,Standing Desk 60in,Furniture,3,494.1,1482.3,315.27,West,California,San Francisco,CUST-1026
+ORD-10326,2025-11-20,Copy Paper Case (10 reams),Office Supplies,2,45.6,91.2,18.1,West,Washington,Seattle,CUST-1004
+ORD-10378,2024-12-12,27-inch QHD Monitor,Electronics,1,279.65,279.65,40.5,Midwest,Ohio,Columbus,CUST-1055
+ORD-10756,2025-09-17,Webcam Privacy Cover,Accessories,3,10.45,31.35,15.53,Midwest,Illinois,Chicago,CUST-1008
+ORD-10080,2025-10-12,Conference Side Table,Furniture,3,279.0,837.0,-74.34,South,Georgia,Atlanta,CUST-1020
+ORD-10261,2025-06-13,USB-C Docking Station,Electronics,5,170.05,850.25,222.2,East,Massachusetts,Boston,CUST-1086
+ORD-10174,2025-10-25,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,9.86,West,Washington,Seattle,CUST-1009
+ORD-10448,2025-05-13,Noise-Cancel Headset,Electronics,1,126.65,126.65,31.28,Midwest,Ohio,Columbus,CUST-1234
+ORD-10035,2025-03-28,ErgoMesh Office Chair,Furniture,3,389.0,1167.0,304.86,East,New York,New York,CUST-1172
+ORD-10536,2025-10-03,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.45,West,California,Los Angeles,CUST-1154
+ORD-10793,2025-07-04,Filing Cabinet 3-Drawer,Furniture,4,219.0,876.0,95.37,South,Georgia,Atlanta,CUST-1039
+ORD-10262,2025-09-30,USB-C Docking Station,Electronics,2,179.0,358.0,112.89,South,Texas,Austin,CUST-1052
+ORD-10624,2025-10-15,Webcam Privacy Cover,Accessories,1,9.9,9.9,4.84,South,Texas,Austin,CUST-1077
+ORD-10631,2025-11-30,Portable SSD 1TB,Accessories,6,92.65,555.9,123.24,West,California,Los Angeles,CUST-1134
+ORD-10621,2025-01-03,Standing Desk 60in,Furniture,1,549.0,549.0,137.71,West,California,San Francisco,CUST-1090
+ORD-10508,2025-05-07,Laptop Sleeve 14in,Accessories,6,34.0,204.0,91.77,South,Georgia,Atlanta,CUST-1009
+ORD-10012,2024-03-11,Laptop Sleeve 14in,Accessories,5,34.0,170.0,75.0,West,California,San Francisco,CUST-1217
+ORD-10194,2025-11-09,Gel Pen Pack (24ct),Office Supplies,6,18.0,108.0,49.55,West,California,San Francisco,CUST-1252
+ORD-10729,2024-10-03,Standing Desk 60in,Furniture,2,549.0,1098.0,254.62,Midwest,Ohio,Columbus,CUST-1189
+ORD-10819,2025-11-22,Conference Side Table,Furniture,3,279.0,837.0,-29.76,West,California,San Francisco,CUST-1103
+ORD-10703,2025-02-02,Braided HDMI Cable 2m,Accessories,2,15.2,30.4,15.07,South,Florida,Miami,CUST-1066
+ORD-10049,2025-12-08,Conference Side Table,Furniture,4,251.1,1004.4,-80.91,West,California,Los Angeles,CUST-1022
+ORD-10797,2025-11-17,Standing Desk 60in,Furniture,2,549.0,1098.0,215.97,South,Florida,Miami,CUST-1161
+ORD-10743,2024-01-18,Noise-Cancel Headset,Electronics,5,149.0,745.0,240.57,East,New York,New York,CUST-1185
+ORD-10740,2024-03-27,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.39,West,California,San Francisco,CUST-1077
+ORD-10032,2024-03-12,USB-C Docking Station,Electronics,3,179.0,537.0,166.78,East,Massachusetts,Boston,CUST-1210
+ORD-10235,2025-08-21,Whiteboard Marker Set,Office Supplies,2,20.9,41.8,14.93,West,California,San Francisco,CUST-1184
+ORD-10433,2024-02-15,Whiteboard Marker Set,Office Supplies,4,22.0,88.0,36.22,West,California,San Francisco,CUST-1160
+ORD-10324,2024-05-23,Webcam Privacy Cover,Accessories,3,11.0,33.0,18.77,West,California,San Francisco,CUST-1248
+ORD-10634,2025-07-19,Wireless Mech Keyboard,Electronics,1,119.0,119.0,39.78,East,New York,New York,CUST-1214
+ORD-10377,2025-12-08,Copy Paper Case (10 reams),Office Supplies,3,48.0,144.0,23.42,East,Massachusetts,Boston,CUST-1047
+ORD-10512,2025-07-26,Ergonomic Mouse Pad,Accessories,4,16.15,64.6,26.91,South,Florida,Miami,CUST-1059
+ORD-10003,2025-07-03,Wireless Mech Keyboard,Electronics,2,101.15,202.3,57.04,Midwest,Illinois,Chicago,CUST-1186
+ORD-10029,2024-12-12,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,7.83,East,New York,New York,CUST-1134
+ORD-10488,2024-12-08,Laptop Sleeve 14in,Accessories,3,30.6,91.8,40.82,West,California,San Francisco,CUST-1108
+ORD-10085,2024-05-31,Noise-Cancel Headset,Electronics,6,134.1,804.6,181.08,West,California,Los Angeles,CUST-1090
+ORD-10173,2024-11-13,Portable SSD 1TB,Accessories,3,103.55,310.65,87.2,Midwest,Illinois,Chicago,CUST-1165
+ORD-10040,2025-05-31,Whiteboard Marker Set,Office Supplies,5,18.7,93.5,34.73,South,Georgia,Atlanta,CUST-1231
+ORD-10488,2024-08-18,Ergonomic Mouse Pad,Accessories,3,19.0,57.0,25.33,South,Georgia,Atlanta,CUST-1191
+ORD-10461,2025-10-15,Wireless Mech Keyboard,Electronics,4,119.0,476.0,157.12,Midwest,Illinois,Chicago,CUST-1095
+ORD-10642,2025-04-12,Conference Side Table,Furniture,2,279.0,558.0,-37.27,South,Florida,Miami,CUST-1092
+ORD-10113,2024-11-12,Laptop Sleeve 14in,Accessories,1,34.0,34.0,14.7,West,California,Los Angeles,CUST-1152
+ORD-10131,2025-12-29,ErgoMesh Office Chair,Furniture,4,350.1,1400.4,270.19,South,Texas,Austin,CUST-1103
+ORD-10469,2025-07-03,Wireless Mech Keyboard,Electronics,1,119.0,119.0,40.35,East,Massachusetts,Boston,CUST-1010
+ORD-10170,2024-05-26,Filing Cabinet 3-Drawer,Furniture,1,197.1,197.1,24.71,East,New York,New York,CUST-1090
+ORD-10095,2024-05-26,Noise-Cancel Headset,Electronics,3,149.0,447.0,115.03,West,Washington,Seattle,CUST-1111
+ORD-10366,2025-03-16,Braided HDMI Cable 2m,Accessories,2,15.2,30.4,16.05,South,Florida,Miami,CUST-1224
+ORD-10639,2024-07-30,Heavy-Duty Stapler,Office Supplies,4,22.1,88.4,25.68,West,California,Los Angeles,CUST-1159
+ORD-10825,2025-04-28,Ergonomic Mouse Pad,Accessories,3,17.1,51.3,21.33,West,California,Los Angeles,CUST-1166
+ORD-10209,invalid-date,Braided HDMI Cable 2m,Accessories,1,15.2,15.2,7.64,West,California,Los Angeles,CUST-1254
+ORD-10580,2025-11-07,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.87,West,California,San Francisco,CUST-1152
+ORD-10568,2025-11-04,Laptop Sleeve 14in,Accessories,1,30.6,30.6,12.36,East,Massachusetts,Boston,CUST-1203
+ORD-10194,2024-09-05,Gel Pen Pack (24ct),Office Supplies,2,16.2,32.4,12.02,West,California,Los Angeles,CUST-1093
+ORD-10135,2024-11-06,ErgoMesh Office Chair,Furniture,2,350.1,700.2,131.17,West,California,San Francisco,CUST-1173
+ORD-10818,2024-05-04,27-inch QHD Monitor,Electronics,3,296.1,888.3,147.93,South,Texas,Austin,CUST-1254
+ORD-10052,2025-07-05,Webcam Privacy Cover,Accessories,1,11.0,11.0,6.34,South,Florida,Miami,CUST-1045
+ORD-10704,2025-10-16,Portable SSD 1TB,Accessories,2,103.55,207.1,46.01,West,California,Los Angeles,CUST-1182
+ORD-10232,2024-10-25,Ergonomic Mouse Pad,Accessories,2,19.0,38.0,18.11,South,Georgia,Atlanta,CUST-1044
+ORD-10409,2025-10-13,Gel Pen Pack (24ct),Office Supplies,3,17.1,51.3,21.88,East,Massachusetts,Boston,CUST-1020
+ORD-10778,2024-07-03,Copy Paper Case (10 reams),Office Supplies,5,48.0,240.0,43.5,East,New York,New York,CUST-1252
+ORD-10660,2025-03-19,ProBook 14 Laptop,Electronics,3,901.55,2704.65,583.73,South,Florida,Miami,CUST-1154
+ORD-10411,2025-06-12,Standing Desk 60in,Furniture,1,521.55,521.55,119.04,Midwest,Illinois,Chicago,CUST-1147
+ORD-10120,2025-05-26,Ergonomic Mouse Pad,Accessories,2,16.15,32.3,12.4,West,California,San Francisco,CUST-1220
+ORD-10087,2025-03-07,Laptop Sleeve 14in,Accessories,2,34.0,68.0,31.35,South,Texas,Austin,CUST-1056
+ORD-10601,2025-01-24,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.48,West,California,Los Angeles,CUST-1036
+ORD-10322,2024-03-24,Braided HDMI Cable 2m,Accessories,1,13.6,13.6,6.57,West,California,San Francisco,CUST-1040
+ORD-10708,2024-02-22,Copy Paper Case (10 reams),Office Supplies,6,48.0,288.0,64.26,West,Washington,Seattle,CUST-1128
+ORD-10536,2024-08-06,Whiteboard Marker Set,Office Supplies,1,18.7,18.7,6.45,South,Florida,Miami,CUST-1223
+ORD-10060,2025-03-02,Dual Monitor Arm,Furniture,3,122.55,367.65,107.92,South,Florida,Miami,CUST-1227
+ORD-10688,2024-12-19,USB-C Docking Station,Electronics,3,179.0,537.0,161.17,South,Florida,Miami,CUST-1219
+ORD-10013,2024-08-18,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,7.69,West,California,San Francisco,CUST-1031
+ORD-10647,2024-06-06,27-inch QHD Monitor,Electronics,5,296.1,1480.5,255.08,West,California,San Francisco,CUST-1025
+ORD-10027,2024-10-10,Copy Paper Case (10 reams),Office Supplies,3,45.6,136.8,28.1,East,Pennsylvania,Philadelphia,CUST-1080
+ORD-10682,2025-01-08,Portable SSD 1TB,Accessories,2,109.0,218.0,57.03,West,California,San Francisco,CUST-1236
+ORD-10818,2024-10-03,USB-C Docking Station,Electronics,4,161.1,644.4,169.81,West,Washington,Seattle,CUST-1170
+ORD-10266,2025-03-02,Whiteboard Marker Set,Office Supplies,1,20.9,20.9,8.5,West,California,San Francisco,CUST-1192
+ORD-10394,2025-06-20,Noise-Cancel Headset,Electronics,1,126.65,126.65,25.35,East,New York,New York,CUST-1026
+ORD-10479,2025-11-24,USB-C Docking Station,Electronics,1,179.0,179.0,51.73,West,California,Los Angeles,CUST-1212
+ORD-10458,2024-11-19,Braided HDMI Cable 2m,Accessories,3,15.2,45.6,23.09,West,California,San Francisco,CUST-1140
+ORD-10186,2025-12-06,Copy Paper Case (10 reams),Office Supplies,1,45.6,45.6,6.66,East,New York,New York,CUST-1039
+ORD-10019,2024-10-30,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,7.75,West,California,San Francisco,CUST-1245
+ORD-10372,2025-04-26,Filing Cabinet 3-Drawer,Furniture,4,219.0,876.0,96.15,South,Georgia,Atlanta,CUST-1128
+ORD-10400,2025-11-15,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,8.45,East,Massachusetts,Boston,CUST-1103
+ORD-10540,2024-05-23,Ergonomic Mouse Pad,Accessories,5,17.1,85.5,38.32,East,Massachusetts,Boston,CUST-1129
+ORD-10761,2024-04-17,Gel Pen Pack (24ct),Office Supplies,4,18.0,72.0,31.04,West,California,San Francisco,CUST-1237
+ORD-10064,2025-07-11,Filing Cabinet 3-Drawer,Furniture,4,219.0,876.0,91.78,West,California,San Francisco,CUST-1148
+ORD-10582,2025-10-26,Conference Side Table,Furniture,1,251.1,251.1,-29.69,West,California,Los Angeles,CUST-1065
+ORD-10505,2025-12-16,Webcam Privacy Cover,Accessories,3,11.0,33.0,17.36,East,New York,New York,CUST-1196
+ORD-10443,2025-03-21,Dual Monitor Arm,Furniture,1,109.65,109.65,23.98,West,Washington,Seattle,CUST-1250
+ORD-10835,2025-11-10,Laptop Sleeve 14in,Accessories,1,30.6,30.6,13.69,West,California,San Francisco,CUST-1019
+ORD-10130,2024-04-26,Ergonomic Mouse Pad,Accessories,2,17.1,34.2,13.83,West,California,Los Angeles,CUST-1134
+ORD-10406,2025-12-05,Portable SSD 1TB,Accessories,2,92.65,185.3,35.65,West,California,San Francisco,CUST-1199
+ORD-10417,2025-08-25,Whiteboard Marker Set,Office Supplies,1,19.8,19.8,6.45,East,New York,New York,CUST-1143
+ORD-10023,2024-05-17,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.45,South,Georgia,Atlanta,CUST-1176
+ORD-10198,2025-02-04,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.09,East,Pennsylvania,Philadelphia,CUST-1152
+ORD-10005,2025-10-12,Copy Paper Case (10 reams),Office Supplies,1,48.0,48.0,9.89,West,California,San Francisco,CUST-1037
+ORD-10689,2025-10-04,USB-C Docking Station,Electronics,1,170.05,170.05,46.21,West,California,Los Angeles,CUST-1089
+ORD-10566,2025-08-22,USB-C Docking Station,Electronics,3,170.05,510.15,133.59,East,New York,New York,CUST-1094
+ORD-10241,2025-05-25,27-inch QHD Monitor,Electronics,1,312.55,312.55,58.91,East,New York,New York,CUST-1103
+ORD-10386,2025-10-13,Ergonomic Mouse Pad,Accessories,1,19.0,19.0,9.17,East,New York,New York,CUST-1227
+ORD-10766,2025-11-14,Laser Toner Cartridge,Office Supplies,1,75.05,75.05,29.44,West,California,San Francisco,CUST-1256
+ORD-10623,2024-03-07,Noise-Cancel Headset,Electronics,4,149.0,596.0,174.39,South,Georgia,Atlanta,CUST-1192
+ORD-10684,2024-11-12,Filing Cabinet 3-Drawer,Furniture,6,186.15,1116.9,87.58,East,Pennsylvania,Philadelphia,CUST-1111
+ORD-10429,2025-01-19,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.45,East,Massachusetts,Boston,CUST-1158
+ORD-10574,2024-06-14,Wireless Mech Keyboard,Electronics,3,119.0,357.0,112.05,West,California,Los Angeles,CUST-1081
+ORD-10163,2025-06-09,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,17.21,East,New York,New York,CUST-1203
+ORD-10834,2024-12-23,ErgoMesh Office Chair,Furniture,6,389.0,2334.0,613.27,West,Washington,Seattle,CUST-1124
+ORD-10629,2024-12-10,Heavy-Duty Stapler,Office Supplies,2,24.7,49.4,15.95,East,New York,New York,CUST-1196
+ORD-10639,2025-02-24,Noise-Cancel Headset,Electronics,2,141.55,283.1,81.24,Midwest,Ohio,Columbus,CUST-1200
+ORD-10511,2025-12-15,Webcam Privacy Cover,Accessories,2,11.0,22.0,11.24,West,California,San Francisco,CUST-1145
+ORD-10044,2025-04-23,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,10.24,East,New York,New York,CUST-1220
+ORD-10320,2024-11-21,Conference Side Table,Furniture,3,279.0,837.0,-45.83,West,Washington,Seattle,CUST-1187
+ORD-10390,2025-04-16,Copy Paper Case (10 reams),Office Supplies,4,48.0,192.0,32.38,West,California,San Francisco,CUST-1154
+ORD-10503,2024-12-19,Braided HDMI Cable 2m,Accessories,1,13.6,13.6,6.58,Midwest,Ohio,Columbus,CUST-1213
+ORD-10043,2025-02-21,27-inch QHD Monitor,Electronics,1,312.55,312.55,65.22,East,New York,New York,
+ORD-10521,2024-11-15,Dual Monitor Arm,Furniture,2,129.0,258.0,92.57,South,Florida,Miami,CUST-1220
+ORD-10051,2025-01-05,Heavy-Duty Stapler,Office Supplies,1,23.4,23.4,8.24,South,Texas,Austin,CUST-1139
+ORD-10803,2024-11-24,Conference Side Table,Furniture,3,279.0,837.0,-71.31,South,Texas,Austin,CUST-1245
+ORD-10078,2025-01-09,ErgoMesh Office Chair,Furniture,1,369.55,369.55,101.59,Midwest,Illinois,Chicago,CUST-1152
+ORD-10635,2025-10-05,Noise-Cancel Headset,Electronics,1,126.65,126.65,23.21,East,Massachusetts,Boston,CUST-1182
+ORD-10276,2024-10-29,Gel Pen Pack (24ct),Office Supplies,3,16.2,48.6,20.01,East,New York,New York,CUST-1098
+ORD-10564,2025-11-12,Ergonomic Mouse Pad,Accessories,2,18.05,36.1,17.03,West,California,San Francisco,
+ORD-10820,2025-03-30,Conference Side Table,Furniture,2,279.0,558.0,-19.18,Midwest,Illinois,Chicago,CUST-1134
+ORD-10330,2025-11-08,Standing Desk 60in,Furniture,2,521.55,1043.1,236.66,Midwest,Illinois,Chicago,CUST-1088
+ORD-10068,2024-10-09,Laser Toner Cartridge,Office Supplies,5,71.1,355.5,112.47,South,Florida,Miami,CUST-1002
+ORD-10653,2025-08-22,Dual Monitor Arm,Furniture,2,109.65,219.3,63.94,East,New York,New York,CUST-1120
+ORD-10570,2024-01-23,Whiteboard Marker Set,Office Supplies,6,20.9,125.4,43.77,South,Georgia,Atlanta,CUST-1231
+ORD-10567,2024-04-18,Gel Pen Pack (24ct),Office Supplies,1,18.0,18.0,8.14,West,California,San Francisco,CUST-1236
+ORD-10028,2025-04-16,Dual Monitor Arm,Furniture,1,109.65,109.65,24.99,South,Florida,Miami,CUST-1169
+ORD-10732,2024-10-25,Wireless Mech Keyboard,Electronics,2,113.05,226.1,66.09,South,Georgia,Atlanta,CUST-1091
+ORD-10792,2025-02-06,Laptop Sleeve 14in,Accessories,4,34.0,136.0,66.29,Midwest,Ohio,Columbus,CUST-1053
+ORD-10416,2025-01-24,Laser Toner Cartridge,Office Supplies,2,67.15,134.3,45.87,West,California,San Francisco,CUST-1084
+ORD-10089,2024-10-08,Laser Toner Cartridge,Office Supplies,2,71.1,142.2,47.98,East,Massachusetts,Boston,CUST-1233
+ORD-10128,2024-03-09,Copy Paper Case (10 reams),Office Supplies,2,43.2,86.4,9.3,East,Massachusetts,Boston,CUST-1079
+ORD-10448,2025-12-13,ErgoMesh Office Chair,Furniture,2,369.55,739.1,178.61,East,New York,New York,CUST-1231
+ORD-10569,2025-10-26,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.67,West,California,Los Angeles,CUST-1076
+ORD-10414,2025-08-27,Wireless Mech Keyboard,Electronics,1,101.15,101.15,28.77,South,Georgia,Atlanta,CUST-1084
+ORD-10400,2025-05-11,Ergonomic Mouse Pad,Accessories,6,17.1,102.6,48.13,West,California,Los Angeles,CUST-1012
+ORD-10056,2024-01-18,Dual Monitor Arm,Furniture,1,116.1,116.1,30.71,West,California,Los Angeles,CUST-1177
+ORD-10739,2024-12-27,Gel Pen Pack (24ct),Office Supplies,3,15.3,45.9,18.28,West,California,Los Angeles,CUST-1058
+ORD-10033,2025-12-14,Heavy-Duty Stapler,Office Supplies,3,24.7,74.1,26.06,West,California,San Francisco,CUST-1090
+ORD-10171,2025-03-13,Copy Paper Case (10 reams),Office Supplies,5,40.8,204.0,23.05,West,California,San Francisco,CUST-1164
+ORD-10668,2025-05-18,Heavy-Duty Stapler,Office Supplies,2,22.1,44.2,12.18,West,California,San Francisco,CUST-1221
+ORD-10647,2025-06-19,USB-C Docking Station,Electronics,2,179.0,358.0,109.38,South,Texas,Austin,CUST-1003
+ORD-10347,2024-09-26,Laser Toner Cartridge,Office Supplies,1,79.0,79.0,29.87,West,California,San Francisco,CUST-1182
+ORD-10058,2024-12-14,Laptop Sleeve 14in,Accessories,1,34.0,34.0,15.37,West,California,San Francisco,CUST-1038
+ORD-10213,2025-08-14,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,12.12,East,Massachusetts,Boston,CUST-1048
+ORD-10551,2025-11-18,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.01,Midwest,Illinois,Chicago,CUST-1258
+ORD-10184,2025-12-09,27-inch QHD Monitor,Electronics,5,279.65,1398.25,288.8,East,New York,New York,CUST-1017
+ORD-10313,2025-01-18,Laptop Sleeve 14in,Accessories,1,28.9,28.9,10.63,East,New York,New York,CUST-1043
+ORD-10455,2024-08-29,27-inch QHD Monitor,Electronics,2,329.0,658.0,182.52,South,Florida,Miami,CUST-1079
+ORD-10341,2025-01-14,Gel Pen Pack (24ct),Office Supplies,5,17.1,85.5,36.48,West,California,San Francisco,CUST-1147
+ORD-10768,2024-12-26,Ergonomic Mouse Pad,Accessories,6,19.0,114.0,51.19,East,New York,New York,CUST-1091
+ORD-10207,2025-05-16,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,19.63,West,California,Los Angeles,CUST-1249
+ORD-10302,2025-12-17,Braided HDMI Cable 2m,Accessories,4,13.6,54.4,25.65,East,New York,New York,CUST-1112
+ORD-10119,2025-04-25,Wireless Mech Keyboard,Electronics,1,119.0,119.0,43.65,West,California,San Francisco,CUST-1217
+ORD-10416,2024-11-02,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.35,West,California,Los Angeles,CUST-1068
+ORD-10719,2025-05-29,Webcam Privacy Cover,Accessories,3,11.0,33.0,17.44,West,California,Los Angeles,CUST-1068
+ORD-10604,2025-11-18,Gel Pen Pack (24ct),Office Supplies,4,18.0,72.0,31.03,West,California,San Francisco,CUST-1005
+ORD-10519,2025-05-01,Whiteboard Marker Set,Office Supplies,3,22.0,66.0,25.37,East,Massachusetts,Boston,CUST-1182
+ORD-10079,2025-10-15,Portable SSD 1TB,Accessories,4,98.1,392.4,82.89,East,New York,New York,CUST-1114
+ORD-10156,2024-12-09,Braided HDMI Cable 2m,Accessories,2,16.0,32.0,17.54,Midwest,Ohio,Columbus,CUST-1240
+ORD-10744,2024-05-21,Noise-Cancel Headset,Electronics,2,149.0,298.0,91.1,East,Pennsylvania,Philadelphia,CUST-1218
+ORD-10800,2025-02-10,27-inch QHD Monitor,Electronics,2,329.0,658.0,136.75,East,New York,New York,CUST-1196
+ORD-10476,2024-12-05,Portable SSD 1TB,Accessories,2,98.1,196.2,44.26,Midwest,Ohio,Columbus,CUST-1238
+ORD-10399,2025-01-17,Wireless Mech Keyboard,Electronics,1,119.0,119.0,38.01,South,Texas,Austin,CUST-1076
+ORD-10777,2025-10-04,USB-C Docking Station,Electronics,1,161.1,161.1,37.83,Midwest,Ohio,Columbus,CUST-1073
+ORD-10827,2025-11-12,Laptop Sleeve 14in,Accessories,1,34.0,34.0,16.95,Midwest,Illinois,Chicago,CUST-1122
+ORD-10439,2025-11-17,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,19.14,West,California,San Francisco,CUST-1240
+ORD-10813,2024-07-23,Standing Desk 60in,Furniture,1,549.0,549.0,111.88,East,New York,New York,CUST-1237
+ORD-10547,2025-10-26,Heavy-Duty Stapler,Office Supplies,4,26.0,104.0,37.04,South,Florida,Miami,CUST-1069
+ORD-10451,2025-10-07,Wireless Mech Keyboard,Electronics,3,107.1,321.3,102.45,Midwest,Illinois,Chicago,CUST-1160
+ORD-10652,2025-12-11,Laser Toner Cartridge,Office Supplies,6,67.15,402.9,125.33,West,California,San Francisco,CUST-1172
+ORD-10324,2024-02-11,Wireless Mech Keyboard,Electronics,1,119.0,119.0,36.11,East,New York,New York,CUST-1106
+ORD-10533,2025-10-01,Webcam Privacy Cover,Accessories,1,11.0,11.0,5.85,West,California,San Francisco,CUST-1244
+ORD-10731,2024-09-20,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,8.5,East,New York,New York,CUST-1203
+ORD-10307,2025-07-08,USB-C Docking Station,Electronics,2,152.15,304.3,79.62,South,Florida,Miami,CUST-1115
+ORD-10803,2025-12-05,Wireless Mech Keyboard,Electronics,1,119.0,119.0,44.27,West,California,Los Angeles,CUST-1073
+ORD-10371,2025-04-19,Wireless Mech Keyboard,Electronics,4,119.0,476.0,144.93,West,California,San Francisco,CUST-1201
+ORD-10834,2025-09-17,27-inch QHD Monitor,Electronics,2,329.0,658.0,162.28,West,Washington,Seattle,CUST-1135
+ORD-10118,2025-06-09,Dual Monitor Arm,Furniture,4,129.0,516.0,182.89,East,New York,New York,CUST-1213
+ORD-10183,2024-03-25,Laser Toner Cartridge,Office Supplies,2,79.0,158.0,65.03,East,New York,New York,CUST-1022
+ORD-10706,2025-06-11,Braided HDMI Cable 2m,Accessories,3,15.2,45.6,20.91,East,Pennsylvania,Philadelphia,CUST-1098
+ORD-10586,2025-01-04,Heavy-Duty Stapler,Office Supplies,4,26.0,104.0,34.05,West,California,San Francisco,CUST-1218
+ORD-10195,2025-07-17,Standing Desk 60in,Furniture,2,549.0,1098.0,270.66,South,Texas,Austin,CUST-1036
+ORD-10438,2025-09-02,Whiteboard Marker Set,Office Supplies,2,22.0,44.0,17.45,East,Pennsylvania,Philadelphia,CUST-1102
+ORD-10362,2024-01-27,USB-C Docking Station,Electronics,1,179.0,179.0,49.54,Midwest,Ohio,Columbus,CUST-1200
+ORD-10523,2024-10-12,Webcam Privacy Cover,Accessories,1,9.35,9.35,4.84,South,Texas,Austin,CUST-1183
+ORD-10469,2025-08-30,Braided HDMI Cable 2m,Accessories,3,15.2,45.6,22.81,West,Washington,Seattle,CUST-1231
+ORD-10068,2025-12-09,Standing Desk 60in,Furniture,5,494.1,2470.5,481.01,West,California,San Francisco,CUST-1070
+ORD-10419,2024-03-07,Filing Cabinet 3-Drawer,Furniture,1,208.05,208.05,24.86,West,California,San Francisco,CUST-1108
+ORD-10268,2025-10-12,Laptop Sleeve 14in,Accessories,2,34.0,68.0,33.79,West,California,Los Angeles,CUST-1243
+ORD-10646,2025-07-15,Whiteboard Marker Set,Office Supplies,1,22.0,22.0,9.62,South,Texas,Austin,CUST-1088
+ORD-10191,2024-03-27,Dual Monitor Arm,Furniture,2,129.0,258.0,86.38,Midwest,Ohio,Columbus,CUST-1087
+ORD-10835,2024-02-03,Laser Toner Cartridge,Office Supplies,4,79.0,316.0,110.96,West,California,Los Angeles,CUST-1169
+ORD-10117,2025-05-07,Ergonomic Mouse Pad,Accessories,4,19.0,76.0,33.95,West,California,San Francisco,CUST-1083
+ORD-10084,2024-09-06,Braided HDMI Cable 2m,Accessories,1,16.0,16.0,8.72,West,California,Los Angeles,CUST-1120
+ORD-10371,2024-01-09,Laptop Sleeve 14in,Accessories,1,32.3,32.3,13.64,West,California,San Francisco,CUST-1256
+ORD-10023,2025-07-10,Ergonomic Mouse Pad,Accessories,1,17.1,17.1,7.16,East,Massachusetts,Boston,CUST-1054
+ORD-10070,2025-02-24,Gel Pen Pack (24ct),Office Supplies,2,15.3,30.6,12.11,South,Texas,Austin,CUST-1078
+ORD-10793,2024-11-18,Heavy-Duty Stapler,Office Supplies,1,26.0,26.0,8.72,South,Georgia,Atlanta,CUST-1189
+ORD-10608,2024-03-07,Dual Monitor Arm,Furniture,4,109.65,438.6,120.65,Midwest,Illinois,Chicago,CUST-1099
+ORD-10335,2024-09-17,Wireless Mech Keyboard,Electronics,1,107.1,107.1,30.81,West,California,Los Angeles,CUST-1097
+ORD-10015,2025-10-29,Copy Paper Case (10 reams),Office Supplies,2,45.6,91.2,17.93,East,Pennsylvania,Philadelphia,CUST-1028
+ORD-10138,2024-05-27,Copy Paper Case (10 reams),Office Supplies,6,48.0,288.0,60.73,South,Texas,Austin,CUST-1055
+ORD-10343,2024-03-29,Gel Pen Pack (24ct),Office Supplies,2,18.0,36.0,15.89,West,Washington,Seattle,CUST-1036
+ORD-10351,2025-12-16,ProBook 14 Laptop,Electronics,1,949.0,949.0,190.14,West,California,Los Angeles,CUST-1052
+ORD-10086,2024-01-27,Dual Monitor Arm,Furniture,2,129.0,258.0,75.84,West,Washington,Seattle,CUST-1027

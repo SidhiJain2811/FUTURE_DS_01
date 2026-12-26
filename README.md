@@ -175,22 +175,13 @@ The 10 tests in `tests/test_analysis.py` cover a standard dataset, missing value
 
 ## Screenshots
 
-Sample results generated using the included synthetic `sample_sales.csv` dataset (1,170 rows across 24 months):
-
-### Overview (after loading sample data)
-![Overview](assets/screenshots/overview.png)
+Results from the cleaned `sample_sales.csv` dataset (1,159 rows after removing 8 duplicate rows and 3 invalid dates and normalizing region casing):
 
 ### Sales Dashboard
-![Sales Dashboard](assets/screenshots/sales_dashboard.png)
-
-### Data Quality & Cleaning
-![Data Quality & Cleaning](assets/screenshots/data_quality.png)
-
-### Revenue Trends
-![Revenue Trends](assets/screenshots/revenue_trends.png)
+![Sales Dashboard (Cleaned Data)](assets/screenshots/sales_dashboard.png)
 
 ### AI Business Insights
-![AI Business Insights](assets/screenshots/insights.png)
+![AI Business Insights (Cleaned Data)](assets/screenshots/insights.png)
 
 ## Known limitations
 
